@@ -85,7 +85,30 @@ npm start
 
 ## ИИ-помощник
 
-Режим «Фразы из уроков» работает сразу. Для нейросети задай в `.env` `TIL_AI_URL`, `TIL_AI_MODEL` и при необходимости `TIL_AI_KEY`, затем пересоздай `app` командой `docker compose up -d app`. Для модели на Windows-хосте адрес имеет вид `http://host.docker.internal:8014/v1/chat/completions`; сервер модели должен принимать подключения из Docker, а ключ должен совпадать с его настройками. Текущий `npm run ai` запускает модель на loopback со случайным временным ключом и рассчитан на локальный Node-сервер. Можно использовать его вместе с PostgreSQL, задав `DATABASE_URL` перед запуском. Веса модели в Docker-образ не входят.
+### Qolda внутри Docker
+
+Модель `.til-data/Qolda-Q4_K_M.gguf` монтируется только для чтения. Для запуска нужен Docker Desktop, а в режиме GPU — совместимая NVIDIA и поддержка GPU в Docker. Рекомендуется не менее 16 ГБ ОЗУ и 6 ГБ свободной памяти для Docker. Сама Qolda занимает около 2,5 ГБ на диске. API модели доступен только внутри Docker-сети; браузер общается с API сайта. Ключ генерирует `docker:init`, он остаётся в `.env` и не передаётся клиенту.
+
+```sh
+npm run docker:init
+npm run docker:ai:gpu
+```
+
+Без NVIDIA:
+
+```sh
+npm run docker:ai
+```
+
+Открой <http://127.0.0.1:4181/#assistant> и выбери режим «Нейросеть». Первый запуск загружает образ и модель. GPU-вариант использует контекст 8192; CPU-вариант — 4096 и меньшие пакеты обработки для снижения расхода памяти. На процессоре ответы заметно медленнее. Не запускай два экземпляра Qolda одновременно.
+
+Команды без Node.js: `docker compose -f compose.yaml -f compose.ai.yaml -f compose.gpu.yaml up -d --build --wait` для NVIDIA и та же команда без последнего `-f compose.gpu.yaml` для CPU. Остановка: соответствующая команда `docker compose ... stop`. Обычный `docker compose up` использует только базовую конфигурацию, поэтому режим выбирай явно.
+
+Для контейнерного llama.cpp используются [официальные образы](https://github.com/ggml-org/llama.cpp/blob/master/docs/docker.md). Qolda Q4_K_M взята из [ISSAI Qolda_GGUF](https://huggingface.co/issai/Qolda_GGUF); SHA-256 файла: `670a2c7a8b09bdf70c35b2b4d26a0c3bab182b78164a18266161c3cdb7b1c74d`.
+
+### Другой endpoint
+
+Режим «Фразы из уроков» работает сразу. Для внешней нейросети в базовой Compose-конфигурации задай в `.env` HTTPS-адрес `TIL_AI_URL`, `TIL_AI_MODEL` и при необходимости `TIL_AI_KEY`, затем пересоздай `app`. HTTP разрешён для loopback и отдельно включённого фиксированного сервиса `http://model:8080/v1/chat/completions`. Произвольные HTTP endpoint и `host.docker.internal` не допускаются. Текущий `npm run ai` запускает модель на loopback со случайным временным ключом и рассчитан на локальный Node-сервер; он также поддерживает PostgreSQL через `DATABASE_URL`. Веса модели не запекаются в образ приложения.
 
 ## Проверки
 

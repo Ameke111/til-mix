@@ -28,8 +28,10 @@ export class ModelError extends Error {
 export function modelSettings(env = process.env) {
   if (!env.TIL_AI_URL || !env.TIL_AI_MODEL) return null;
   const url = new URL(env.TIL_AI_URL);
-  if (url.protocol !== 'https:' && !(url.protocol === 'http:' && ['127.0.0.1', 'localhost', '[::1]'].includes(url.hostname))) {
-    throw new Error('TIL_AI_URL requires HTTPS or a loopback HTTP address.');
+  const internalModel = env.TIL_AI_INTERNAL === '1' && Boolean(env.TIL_AI_KEY)
+    && url.origin === 'http://model:8080' && url.pathname === '/v1/chat/completions';
+  if (url.protocol !== 'https:' && !internalModel && !(url.protocol === 'http:' && ['127.0.0.1', 'localhost', '[::1]'].includes(url.hostname))) {
+    throw new Error('TIL_AI_URL requires HTTPS, loopback or the explicitly configured Compose model service.');
   }
   if (url.username || url.password || url.search || url.hash) throw new Error('Keep model credentials in TIL_AI_KEY.');
   return { url: url.href, model: env.TIL_AI_MODEL, key: env.TIL_AI_KEY };

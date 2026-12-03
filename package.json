@@ -14,6 +14,8 @@
     "demo": "node demo.js",
     "admin": "node admin.js",
     "docker:init": "node init-docker.js",
+    "docker:ai": "docker compose -f compose.yaml -f compose.ai.yaml up -d --build --wait",
+    "docker:ai:gpu": "docker compose -f compose.yaml -f compose.ai.yaml -f compose.gpu.yaml up -d --build --wait",
     "db:migrate": "node migrate-sqlite.js",
     "build": "node build.js",
     "preview": "node build.js --preview",

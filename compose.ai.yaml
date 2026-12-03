@@ -1,0 +1,53 @@
+services:
+  model:
+    image: ghcr.io/ggml-org/llama.cpp:server@sha256:df64ba4823d816624f4e14e6e79da6d1f876925905a7a4fb72a1ec868d5b5959
+    environment:
+      LLAMA_API_KEY: ${TIL_AI_KEY:?Run npm run docker:init to generate a model key}
+    command:
+      - -m
+      - /models/Qolda-Q4_K_M.gguf
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8080"
+      - -c
+      - "4096"
+      - -np
+      - "1"
+      - --jinja
+      - --alias
+      - til-tutor
+      - --reasoning
+      - "off"
+      - -ngl
+      - "${TIL_GPU_LAYERS:-0}"
+      - -t
+      - "4"
+      - -b
+      - "128"
+      - -ub
+      - "128"
+    volumes:
+      - type: bind
+        source: ./.til-data/Qolda-Q4_K_M.gguf
+        target: /models/Qolda-Q4_K_M.gguf
+        read_only: true
+        bind:
+          create_host_path: false
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "--silent", "http://127.0.0.1:8080/health"]
+      interval: 5s
+      timeout: 5s
+      retries: 36
+      start_period: 30s
+    restart: unless-stopped
+    mem_limit: 5g
+  app:
+    environment:
+      TIL_AI_URL: http://model:8080/v1/chat/completions
+      TIL_AI_MODEL: til-tutor
+      TIL_AI_INTERNAL: "1"
+      TIL_AI_KEY: ${TIL_AI_KEY:?Run npm run docker:init first}
+    depends_on:
+      model:
+        condition: service_healthy

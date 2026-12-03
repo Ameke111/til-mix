@@ -26,6 +26,16 @@ test('model context follows the course and excludes lessons in another language'
   }
 });
 
+test('Compose HTTP model is restricted to its fixed service endpoint, explicit opt-in and a server key', () => {
+  const settings = { TIL_AI_URL: 'http://model:8080/v1/chat/completions', TIL_AI_MODEL: 'til-tutor', TIL_AI_KEY: 'fixture-key', TIL_AI_INTERNAL: '1' };
+  assert.equal(modelSettings(settings).url, settings.TIL_AI_URL);
+  for (const changed of [{ TIL_AI_INTERNAL: '' }, { TIL_AI_KEY: '' }, { TIL_AI_URL: 'http://example.com/v1/chat/completions' },
+    { TIL_AI_URL: 'http://host.docker.internal:8014/v1/chat/completions' }, { TIL_AI_URL: 'http://model:8080/other' },
+    { TIL_AI_URL: 'http://model:8080/v1/chat/completions?key=secret' }]) {
+    assert.throws(() => modelSettings({ ...settings, ...changed }));
+  }
+});
+
 test('server proxies conversation and keeps credentials on the server', async (t) => {
   let received;
   const upstream = createServer(async (req, res) => {

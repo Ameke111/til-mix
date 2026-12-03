@@ -7,4 +7,6 @@ dist/
 .til-data/
 *.sqlite*
 *.dump
+docker-images/
+transfer/
 __pycache__/
