@@ -2,7 +2,9 @@ node_modules/
 dist/
 .vite/
 .env*
+!.env.example
 *.local
 .til-data/
 *.sqlite*
+*.dump
 __pycache__/

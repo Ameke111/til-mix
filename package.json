@@ -13,6 +13,8 @@
     "predemo": "npm run build",
     "demo": "node demo.js",
     "admin": "node admin.js",
+    "docker:init": "node init-docker.js",
+    "db:migrate": "node migrate-sqlite.js",
     "build": "node build.js",
     "preview": "node build.js --preview",
     "lint": "eslint . --max-warnings=0",
@@ -25,6 +27,7 @@
     "globals": "^17.14.0"
   },
   "dependencies": {
+    "pg": "^8.23.1",
     "vosk-browser": "0.0.8"
   },
   "overrides": {

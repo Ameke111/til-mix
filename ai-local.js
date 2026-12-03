@@ -42,8 +42,9 @@ try {
     await new Promise((resolve) => setTimeout(resolve, 1000));
   }
   if (!ready) throw new Error('Модель не запустилась за 90 секунд.');
-  server = createTilServer({ origin: `http://127.0.0.1:${sitePort}`, dbPath: resolve('.til-data/til-mix.sqlite'),
+  server = createTilServer({ origin: `http://127.0.0.1:${sitePort}`, dbPath: resolve('.til-data/til-mix.sqlite'), databaseUrl: process.env.DATABASE_URL,
     ai: { url: `http://127.0.0.1:${modelPort}/v1/chat/completions`, model: 'til-tutor', key } });
+  await server.databaseReady;
   server.on('error', (error) => { console.error(error.message); process.exitCode = 1; stop(); });
   server.listen(sitePort, '127.0.0.1', () => console.log(`Тіл Mix с нейросетью http://127.0.0.1:${sitePort}/#assistant`));
 } catch (error) {

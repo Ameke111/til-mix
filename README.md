@@ -31,6 +31,15 @@
 
 ## Запуск
 
+### Docker + PostgreSQL
+
+```sh
+npm run docker:init
+docker compose up -d --build --wait
+```
+
+Открой <http://127.0.0.1:4181/>. База PostgreSQL хранится в отдельном томе, приложение подключается через `DATABASE_URL`. Доступны перенос аккаунтов и прогресса из SQLite, подключение pgAdmin и команды владельца. Пошаговые инструкции: [DOCKER.md](DOCKER.md). Без `DATABASE_URL` локальный сервер использует SQLite.
+
 Нужен Node.js 24 или новее.
 
 ```sh
