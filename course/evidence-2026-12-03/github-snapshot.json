@@ -1,0 +1,2167 @@
+{
+  "captured_utc": "2026-12-03T18:57:57.786Z",
+  "scope": "Ameke111/til-mix; repository metadata only",
+  "issues": [
+    {
+      "number": 29,
+      "title": "[ЛЗ 7 / R03] Проверить предел нагрузки формы входа",
+      "url": "https://github.com/Ameke111/til-mix/issues/29",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-11-15T17:30:52Z",
+      "closed_at": null,
+      "labels": [],
+      "assignees": []
+    },
+    {
+      "number": 28,
+      "title": "[ЛЗ 7 / R02] Восстановить SQLite из резервной копии",
+      "url": "https://github.com/Ameke111/til-mix/issues/28",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-11-15T17:30:51Z",
+      "closed_at": null,
+      "labels": [],
+      "assignees": []
+    },
+    {
+      "number": 27,
+      "title": "[ЛЗ 7 / R01] Подтвердить размещение и режим данных для пилота",
+      "url": "https://github.com/Ameke111/til-mix/issues/27",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-11-15T17:30:49Z",
+      "closed_at": null,
+      "labels": [],
+      "assignees": []
+    },
+    {
+      "number": 26,
+      "title": "[ЛЗ 9 / S2] Проверить обращение и прямую ссылку на урок",
+      "url": "https://github.com/Ameke111/til-mix/issues/26",
+      "state": "closed",
+      "state_reason": "completed",
+      "created_at": "2026-11-15T17:28:39Z",
+      "closed_at": "2026-11-15T17:29:24Z",
+      "labels": [],
+      "assignees": []
+    },
+    {
+      "number": 25,
+      "title": "[ЛЗ 9 / S2] Проверить перенос прогресса из копии",
+      "url": "https://github.com/Ameke111/til-mix/issues/25",
+      "state": "closed",
+      "state_reason": "completed",
+      "created_at": "2026-11-15T17:28:03Z",
+      "closed_at": "2026-11-15T17:28:38Z",
+      "labels": [],
+      "assignees": []
+    },
+    {
+      "number": 24,
+      "title": "[ЛЗ 9 / S1] Проверить изоляцию прогресса и отзыв сессии",
+      "url": "https://github.com/Ameke111/til-mix/issues/24",
+      "state": "closed",
+      "state_reason": "completed",
+      "created_at": "2026-11-15T17:26:13Z",
+      "closed_at": "2026-11-15T17:28:02Z",
+      "labels": [],
+      "assignees": []
+    },
+    {
+      "number": 23,
+      "title": "[ЛЗ 9 / S1] Проверить регистрацию и вход через браузер",
+      "url": "https://github.com/Ameke111/til-mix/issues/23",
+      "state": "closed",
+      "state_reason": "completed",
+      "created_at": "2026-11-15T17:24:40Z",
+      "closed_at": "2026-11-15T17:26:11Z",
+      "labels": [],
+      "assignees": []
+    },
+    {
+      "number": 22,
+      "title": "T18 · Провести занятие по инструкции",
+      "url": "https://github.com/Ameke111/til-mix/issues/22",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-11-15T16:50:29Z",
+      "closed_at": null,
+      "labels": [
+        "epic: pilot"
+      ],
+      "assignees": []
+    },
+    {
+      "number": 21,
+      "title": "T17 · Пройти урок с клавиатуры",
+      "url": "https://github.com/Ameke111/til-mix/issues/21",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-11-15T16:50:27Z",
+      "closed_at": null,
+      "labels": [
+        "epic: platform"
+      ],
+      "assignees": []
+    },
+    {
+      "number": 20,
+      "title": "T16 · Увидеть, помогла ли практика пилоту",
+      "url": "https://github.com/Ameke111/til-mix/issues/20",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-11-15T16:50:24Z",
+      "closed_at": null,
+      "labels": [
+        "epic: pilot"
+      ],
+      "assignees": []
+    },
+    {
+      "number": 19,
+      "title": "T15 · Собрать фразу из слов",
+      "url": "https://github.com/Ameke111/til-mix/issues/19",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-11-15T16:50:23Z",
+      "closed_at": null,
+      "labels": [
+        "epic: practice"
+      ],
+      "assignees": []
+    },
+    {
+      "number": 18,
+      "title": "T14 · Спросить о книге в библиотеке",
+      "url": "https://github.com/Ameke111/til-mix/issues/18",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-11-15T16:50:21Z",
+      "closed_at": null,
+      "labels": [
+        "epic: dialogue"
+      ],
+      "assignees": []
+    },
+    {
+      "number": 17,
+      "title": "T13 · Перенести прогресс на другое устройство",
+      "url": "https://github.com/Ameke111/til-mix/issues/17",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-11-15T16:50:18Z",
+      "closed_at": null,
+      "labels": [
+        "epic: platform"
+      ],
+      "assignees": []
+    },
+    {
+      "number": 16,
+      "title": "T12 · Поделиться ссылкой на один урок",
+      "url": "https://github.com/Ameke111/til-mix/issues/16",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-11-15T16:50:16Z",
+      "closed_at": null,
+      "labels": [
+        "epic: platform"
+      ],
+      "assignees": []
+    },
+    {
+      "number": 15,
+      "title": "T11 · Пройти первое задание без объяснений",
+      "url": "https://github.com/Ameke111/til-mix/issues/15",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-11-15T16:50:14Z",
+      "closed_at": null,
+      "labels": [
+        "epic: learning"
+      ],
+      "assignees": []
+    },
+    {
+      "number": 14,
+      "title": "T10 · Убедиться в естественности реплик",
+      "url": "https://github.com/Ameke111/til-mix/issues/14",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-11-15T16:49:52Z",
+      "closed_at": null,
+      "labels": [
+        "epic: dialogue"
+      ],
+      "assignees": []
+    },
+    {
+      "number": 13,
+      "title": "T09 · Слушать фразы на телефоне",
+      "url": "https://github.com/Ameke111/til-mix/issues/13",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-11-15T16:49:50Z",
+      "closed_at": null,
+      "labels": [
+        "epic: platform"
+      ],
+      "assignees": []
+    },
+    {
+      "number": 12,
+      "title": "T08 · Видеть недельную цель и активность",
+      "url": "https://github.com/Ameke111/til-mix/issues/12",
+      "state": "closed",
+      "state_reason": "completed",
+      "created_at": "2026-11-15T16:49:37Z",
+      "closed_at": "2026-11-15T16:49:39Z",
+      "labels": [
+        "epic: learning"
+      ],
+      "assignees": []
+    },
+    {
+      "number": 11,
+      "title": "T07 · Тренироваться в двух направлениях",
+      "url": "https://github.com/Ameke111/til-mix/issues/11",
+      "state": "closed",
+      "state_reason": "completed",
+      "created_at": "2026-11-15T16:49:35Z",
+      "closed_at": "2026-11-15T16:49:37Z",
+      "labels": [
+        "epic: practice"
+      ],
+      "assignees": []
+    },
+    {
+      "number": 10,
+      "title": "T06 · Повторять карточки по расписанию",
+      "url": "https://github.com/Ameke111/til-mix/issues/10",
+      "state": "closed",
+      "state_reason": "completed",
+      "created_at": "2026-11-15T16:49:33Z",
+      "closed_at": "2026-11-15T16:49:36Z",
+      "labels": [
+        "epic: vocabulary"
+      ],
+      "assignees": []
+    },
+    {
+      "number": 9,
+      "title": "T05 · Отправить фразу на повторение",
+      "url": "https://github.com/Ameke111/til-mix/issues/9",
+      "state": "closed",
+      "state_reason": "completed",
+      "created_at": "2026-11-15T16:49:31Z",
+      "closed_at": "2026-11-15T16:49:34Z",
+      "labels": [
+        "epic: vocabulary"
+      ],
+      "assignees": []
+    },
+    {
+      "number": 8,
+      "title": "T04 · Найти фразу и сохранить в избранное",
+      "url": "https://github.com/Ameke111/til-mix/issues/8",
+      "state": "closed",
+      "state_reason": "completed",
+      "created_at": "2026-11-15T16:49:30Z",
+      "closed_at": "2026-11-15T16:49:32Z",
+      "labels": [
+        "epic: vocabulary"
+      ],
+      "assignees": []
+    },
+    {
+      "number": 7,
+      "title": "T03 · Восстановить урок и прогресс",
+      "url": "https://github.com/Ameke111/til-mix/issues/7",
+      "state": "closed",
+      "state_reason": "completed",
+      "created_at": "2026-11-15T16:49:13Z",
+      "closed_at": "2026-11-15T16:49:16Z",
+      "labels": [
+        "epic: platform"
+      ],
+      "assignees": []
+    },
+    {
+      "number": 6,
+      "title": "T02 · Выбрать реплику и увидеть последствия",
+      "url": "https://github.com/Ameke111/til-mix/issues/6",
+      "state": "closed",
+      "state_reason": "completed",
+      "created_at": "2026-11-15T16:48:12Z",
+      "closed_at": "2026-11-15T16:48:14Z",
+      "labels": [
+        "epic: dialogue"
+      ],
+      "assignees": []
+    },
+    {
+      "number": 5,
+      "title": "T01 · Продолжить обучение по маршруту",
+      "url": "https://github.com/Ameke111/til-mix/issues/5",
+      "state": "closed",
+      "state_reason": "completed",
+      "created_at": "2026-11-15T16:47:58Z",
+      "closed_at": "2026-11-15T16:48:01Z",
+      "labels": [
+        "epic: learning"
+      ],
+      "assignees": []
+    },
+    {
+      "number": 4,
+      "title": "[Story] Проверить озвучку на телефонах",
+      "url": "https://github.com/Ameke111/til-mix/issues/4",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-11-15T16:34:17Z",
+      "closed_at": null,
+      "labels": [],
+      "assignees": []
+    },
+    {
+      "number": 3,
+      "title": "[Lab 04] Подготовить карту историй и критерии приёмки",
+      "url": "https://github.com/Ameke111/til-mix/issues/3",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-11-15T16:34:16Z",
+      "closed_at": null,
+      "labels": [],
+      "assignees": []
+    },
+    {
+      "number": 2,
+      "title": "[Research] Согласовать заказчика и пилотную группу",
+      "url": "https://github.com/Ameke111/til-mix/issues/2",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-11-15T16:34:15Z",
+      "closed_at": null,
+      "labels": [],
+      "assignees": []
+    },
+    {
+      "number": 1,
+      "title": "[Research] Вычитать казахские реплики с преподавателем",
+      "url": "https://github.com/Ameke111/til-mix/issues/1",
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-11-15T16:34:00Z",
+      "closed_at": null,
+      "labels": [],
+      "assignees": []
+    }
+  ],
+  "commits": [
+    {
+      "sha": "c99584584ff5a70551d18514f5baa3a4b65e4f88",
+      "url": "https://github.com/Ameke111/til-mix/commit/c99584584ff5a70551d18514f5baa3a4b65e4f88",
+      "message": "Connect containerized Qolda and document transferable project and lab gaps",
+      "date": "2026-12-03T18:31:12Z"
+    },
+    {
+      "sha": "e1f8dd76e7b866e3f1d433878a67cb30e31acc49",
+      "url": "https://github.com/Ameke111/til-mix/commit/e1f8dd76e7b866e3f1d433878a67cb30e31acc49",
+      "message": "Add PostgreSQL storage, SQLite migration and Docker Compose deployment",
+      "date": "2026-12-03T18:03:53Z"
+    },
+    {
+      "sha": "4cad195b06939fe3f6d77816f57c6efc47998fcf",
+      "url": "https://github.com/Ameke111/til-mix/commit/4cad195b06939fe3f6d77816f57c6efc47998fcf",
+      "message": "Add personalized course plan and interactive review forecast",
+      "date": "2026-11-20T08:55:22Z"
+    },
+    {
+      "sha": "920364b7841219026368863862619c5deaca92f8",
+      "url": "https://github.com/Ameke111/til-mix/commit/920364b7841219026368863862619c5deaca92f8",
+      "message": "Add bounded difficult-card retries and detailed review results",
+      "date": "2026-11-20T08:42:08Z"
+    },
+    {
+      "sha": "0c752d64d7728cd679a145fb9d138080f5246cb5",
+      "url": "https://github.com/Ameke111/til-mix/commit/0c752d64d7728cd679a145fb9d138080f5246cb5",
+      "message": "Add targeted review, reverse flashcards and free practice mode",
+      "date": "2026-11-20T08:22:33Z"
+    },
+    {
+      "sha": "fd697859e63541971d4c7c73beff6a9a02235a9c",
+      "url": "https://github.com/Ameke111/til-mix/commit/fd697859e63541971d4c7c73beff6a9a02235a9c",
+      "message": "Add persistent lesson bookmarks and resume learning shelf",
+      "date": "2026-11-20T08:13:57Z"
+    },
+    {
+      "sha": "df1c35635e51281508e264e1b0f18f712b1ee949",
+      "url": "https://github.com/Ameke111/til-mix/commit/df1c35635e51281508e264e1b0f18f712b1ee949",
+      "message": "Expand header navigation and add searchable lesson catalogue filters",
+      "date": "2026-11-20T08:07:03Z"
+    },
+    {
+      "sha": "7392944e77e7851b5395ec71bbfd7c9c7af4daeb",
+      "url": "https://github.com/Ameke111/til-mix/commit/7392944e77e7851b5395ec71bbfd7c9c7af4daeb",
+      "message": "Add English and Turkish courses with 24 lessons and compact navigation",
+      "date": "2026-11-20T07:58:57Z"
+    },
+    {
+      "sha": "5eeef19e89d57b689c6a4731807240a1291d95c3",
+      "url": "https://github.com/Ameke111/til-mix/commit/5eeef19e89d57b689c6a4731807240a1291d95c3",
+      "message": "Connect local Qolda language model to conversational tutor",
+      "date": "2026-11-20T04:34:27Z"
+    },
+    {
+      "sha": "93c133a4c9d5cefac0e1501b820411d5a7f6811a",
+      "url": "https://github.com/Ameke111/til-mix/commit/93c133a4c9d5cefac0e1501b820411d5a7f6811a",
+      "message": "Add contextual follow-ups and phrase practice to learning assistant",
+      "date": "2026-11-20T04:14:55Z"
+    },
+    {
+      "sha": "06002b5b35c54025093ac3131138054f339539c6",
+      "url": "https://github.com/Ameke111/til-mix/commit/06002b5b35c54025093ac3131138054f339539c6",
+      "message": "Add on-device Kazakh learning assistant",
+      "date": "2026-11-20T03:58:31Z"
+    },
+    {
+      "sha": "cb7719beed2c5031bb4c5e4088ad04a94fd861dd",
+      "url": "https://github.com/Ameke111/til-mix/commit/cb7719beed2c5031bb4c5e4088ad04a94fd861dd",
+      "message": "Merge pull request #42 from Ameke111/codex/kazakh-speaking\n\nДобавить тренажёр произношения и три казахских диалога",
+      "date": "2026-11-18T20:36:47Z"
+    },
+    {
+      "sha": "5d0941524ac88954d5394ba4eb4edf31e1b6ed18",
+      "url": "https://github.com/Ameke111/til-mix/commit/5d0941524ac88954d5394ba4eb4edf31e1b6ed18",
+      "message": "Bundle the verified Kazakh speech model in Pages releases",
+      "date": "2026-11-18T20:35:42Z"
+    },
+    {
+      "sha": "7760c0b6d77b09ef84e9d78d1ed03af8fd513a35",
+      "url": "https://github.com/Ameke111/til-mix/commit/7760c0b6d77b09ef84e9d78d1ed03af8fd513a35",
+      "message": "Build the private Kazakh speaking trainer and three lessons",
+      "date": "2026-11-18T20:35:06Z"
+    },
+    {
+      "sha": "d2049b4c7648864b2f1fbc8b82b81cd6d162fdc2",
+      "url": "https://github.com/Ameke111/til-mix/commit/d2049b4c7648864b2f1fbc8b82b81cd6d162fdc2",
+      "message": "Add Kazakh samples for the three new dialogues",
+      "date": "2026-11-18T20:33:57Z"
+    },
+    {
+      "sha": "f52b8f0055aca0f36a8e1239d914fda398d00d56",
+      "url": "https://github.com/Ameke111/til-mix/commit/f52b8f0055aca0f36a8e1239d914fda398d00d56",
+      "message": "Merge pull request #41 from Ameke111/codex/listening-landscape-fit\n\nИсправить меню в альбомной ориентации",
+      "date": "2026-11-18T19:29:26Z"
+    },
+    {
+      "sha": "31fdac839a2c4fbb61766a67dbeb4f1592065f64",
+      "url": "https://github.com/Ameke111/til-mix/commit/31fdac839a2c4fbb61766a67dbeb4f1592065f64",
+      "message": "Keep navigation within landscape phone screens",
+      "date": "2026-11-18T19:28:34Z"
+    },
+    {
+      "sha": "6801b61c9dde02dac012917ee94be531032d4262",
+      "url": "https://github.com/Ameke111/til-mix/commit/6801b61c9dde02dac012917ee94be531032d4262",
+      "message": "Merge pull request #40 from Ameke111/codex/listening-and-mobile\n\nДобавить аудирование и три новых урока",
+      "date": "2026-11-18T19:27:14Z"
+    },
+    {
+      "sha": "e0f2d06826654b41ab2cf7feb785366c1521a7b6",
+      "url": "https://github.com/Ameke111/til-mix/commit/e0f2d06826654b41ab2cf7feb785366c1521a7b6",
+      "message": "Add listening practice and three everyday lessons",
+      "date": "2026-11-18T19:25:56Z"
+    },
+    {
+      "sha": "4046fb6f1dbfc81489aade4a1c288c863ecb4187",
+      "url": "https://github.com/Ameke111/til-mix/commit/4046fb6f1dbfc81489aade4a1c288c863ecb4187",
+      "message": "Add twelve offline audio clips for listening practice",
+      "date": "2026-11-18T19:25:22Z"
+    },
+    {
+      "sha": "0faf234f793f3d283b7a498b70a8056877011f8c",
+      "url": "https://github.com/Ameke111/til-mix/commit/0faf234f793f3d283b7a498b70a8056877011f8c",
+      "message": "Document the source of the Kazakh listening recordings",
+      "date": "2026-11-18T19:24:51Z"
+    },
+    {
+      "sha": "572e5769792c892fa00cd78fe1c1036df685a967",
+      "url": "https://github.com/Ameke111/til-mix/commit/572e5769792c892fa00cd78fe1c1036df685a967",
+      "message": "Merge pull request #39 from Ameke111/codex/lesson-count-labels\n\nИсправить подписи к числу уроков",
+      "date": "2026-11-18T19:13:46Z"
+    },
+    {
+      "sha": "89b7b888d368a1269b647ceccf1c6fc8350d7d91",
+      "url": "https://github.com/Ameke111/til-mix/commit/89b7b888d368a1269b647ceccf1c6fc8350d7d91",
+      "message": "Make lesson counts read naturally in Russian",
+      "date": "2026-11-18T19:12:54Z"
+    },
+    {
+      "sha": "8ad6ac86eda8a01a8f993d84a2e119e3d75f4930",
+      "url": "https://github.com/Ameke111/til-mix/commit/8ad6ac86eda8a01a8f993d84a2e119e3d75f4930",
+      "message": "Merge pull request #38 from Ameke111/codex/lessons-and-capstone\n\nДобавить главу «Город и инициативы» и ЛЗ 13–15",
+      "date": "2026-11-18T19:10:51Z"
+    },
+    {
+      "sha": "2234937888fcce8c0f23998e059f07a591f593f8",
+      "url": "https://github.com/Ameke111/til-mix/commit/2234937888fcce8c0f23998e059f07a591f593f8",
+      "message": "Index the capstone labs and update the site overview",
+      "date": "2026-11-18T19:09:45Z"
+    },
+    {
+      "sha": "5a4c1e23e0763d91422667aa7a1b68dff8a387fb",
+      "url": "https://github.com/Ameke111/til-mix/commit/5a4c1e23e0763d91422667aa7a1b68dff8a387fb",
+      "message": "Complete Lab 15 defense materials and course portfolio",
+      "date": "2026-11-18T19:09:33Z"
+    },
+    {
+      "sha": "ea882f1fd3d40aa673f6c7cc77b126da16422f48",
+      "url": "https://github.com/Ameke111/til-mix/commit/ea882f1fd3d40aa673f6c7cc77b126da16422f48",
+      "message": "Publish Lab 14 WSJF, sponsor status and project dashboard",
+      "date": "2026-11-18T19:07:23Z"
+    },
+    {
+      "sha": "2358a46f44b316a5664ca3e3c3a26f98ad2291a6",
+      "url": "https://github.com/Ameke111/til-mix/commit/2358a46f44b316a5664ca3e3c3a26f98ad2291a6",
+      "message": "Schedule the Lab 13 weekly PM report",
+      "date": "2026-11-18T19:01:15Z"
+    },
+    {
+      "sha": "c9e55607d98ba6a75b735ff5dfd56f061f1c5ca9",
+      "url": "https://github.com/Ameke111/til-mix/commit/c9e55607d98ba6a75b735ff5dfd56f061f1c5ca9",
+      "message": "Run and document Lab 13 weekly PM status assistant",
+      "date": "2026-11-18T19:00:55Z"
+    },
+    {
+      "sha": "993714d86f06785454b3ab293988b095ccfe0f43",
+      "url": "https://github.com/Ameke111/til-mix/commit/993714d86f06785454b3ab293988b095ccfe0f43",
+      "message": "Add three lessons and lesson-focused practice",
+      "date": "2026-11-18T18:59:29Z"
+    },
+    {
+      "sha": "b4ebb1a3964f437ddd956124a7a7d1da17c6bfa7",
+      "url": "https://github.com/Ameke111/til-mix/commit/b4ebb1a3964f437ddd956124a7a7d1da17c6bfa7",
+      "message": "Merge pull request #37 from Ameke111/codex/mistake-button-contrast\n\nУлучшить контраст и размер кнопки повторения",
+      "date": "2026-11-18T18:53:46Z"
+    },
+    {
+      "sha": "71727c5eb9e904d500f8e2ef9c90c9afd456a18c",
+      "url": "https://github.com/Ameke111/til-mix/commit/71727c5eb9e904d500f8e2ef9c90c9afd456a18c",
+      "message": "Preserve mistake button contrast and touch area",
+      "date": "2026-11-18T18:52:46Z"
+    },
+    {
+      "sha": "d2a1b45f59e68f754bfd07f421ca3093830c44b6",
+      "url": "https://github.com/Ameke111/til-mix/commit/d2a1b45f59e68f754bfd07f421ca3093830c44b6",
+      "message": "Merge pull request #36 from Ameke111/codex/mistake-practice-labs\n\nДобавить работу над ошибками и ЛЗ 11–12",
+      "date": "2026-11-18T18:51:25Z"
+    },
+    {
+      "sha": "7f8f3daff265ab0f6a3a36bac77c8f053b7bdeaf",
+      "url": "https://github.com/Ameke111/til-mix/commit/7f8f3daff265ab0f6a3a36bac77c8f053b7bdeaf",
+      "message": "Link the new labs and mistake practice from the README",
+      "date": "2026-11-18T18:50:07Z"
+    },
+    {
+      "sha": "cc286f55025ae3f0e0aecadf21ff3b380130ce0a",
+      "url": "https://github.com/Ameke111/til-mix/commit/cc286f55025ae3f0e0aecadf21ff3b380130ce0a",
+      "message": "Run Lab 12 local AI hint evaluation and record the decision",
+      "date": "2026-11-18T18:49:45Z"
+    },
+    {
+      "sha": "32efe851bad4ebb542399eff994eed38a05c57a5",
+      "url": "https://github.com/Ameke111/til-mix/commit/32efe851bad4ebb542399eff994eed38a05c57a5",
+      "message": "Document Lab 11 acceptance, monitoring, and incident response",
+      "date": "2026-11-18T18:49:14Z"
+    },
+    {
+      "sha": "79433a5e05cfed69ccf809f0bdea9bde263ecf3f",
+      "url": "https://github.com/Ameke111/til-mix/commit/79433a5e05cfed69ccf809f0bdea9bde263ecf3f",
+      "message": "Build focused practice from learner mistakes",
+      "date": "2026-11-18T18:43:05Z"
+    },
+    {
+      "sha": "c614afc986532202efcc9aced6defaef6818de2b",
+      "url": "https://github.com/Ameke111/til-mix/commit/c614afc986532202efcc9aced6defaef6818de2b",
+      "message": "Merge pull request #35 from Ameke111/codex/tulki-roaming\n\nТіл Mix — Түлкі бегает и следит за курсором",
+      "date": "2026-11-18T06:07:22Z"
+    },
+    {
+      "sha": "f73450f3e762e6159a5d4b6acfd594d3628bc542",
+      "url": "https://github.com/Ameke111/til-mix/commit/f73450f3e762e6159a5d4b6acfd594d3628bc542",
+      "message": "Добавить пробежки Түлкі и реакцию на курсор",
+      "date": "2026-11-18T06:06:10Z"
+    },
+    {
+      "sha": "4306c0ec9d8ef84ce72dbc55e168cbe2bf44545b",
+      "url": "https://github.com/Ameke111/til-mix/commit/4306c0ec9d8ef84ce72dbc55e168cbe2bf44545b",
+      "message": "Merge pull request #34 from Ameke111/codex/floating-tulki\n\nТіл Mix — Түлкі в углу экрана",
+      "date": "2026-11-18T06:01:21Z"
+    },
+    {
+      "sha": "9fdd34f3ea227044802df6c275939ac26945f902",
+      "url": "https://github.com/Ameke111/til-mix/commit/9fdd34f3ea227044802df6c275939ac26945f902",
+      "message": "Вынести Түлкі в угол экрана",
+      "date": "2026-11-18T06:00:08Z"
+    },
+    {
+      "sha": "82d506bbda64997c9453129ec3ef0f35bdc49cf8",
+      "url": "https://github.com/Ameke111/til-mix/commit/82d506bbda64997c9453129ec3ef0f35bdc49cf8",
+      "message": "Merge pull request #33 from Ameke111/codex/tulki-and-owner-demo\n\nТіл Mix — лисёнок Түлкі и демо-админка",
+      "date": "2026-11-18T05:53:59Z"
+    },
+    {
+      "sha": "d446c398032169f9851b8792d84e6a68264cd64d",
+      "url": "https://github.com/Ameke111/til-mix/commit/d446c398032169f9851b8792d84e6a68264cd64d",
+      "message": "Добавить Түлкі и демо-панель владельца",
+      "date": "2026-11-18T05:52:02Z"
+    },
+    {
+      "sha": "a8e729a9a329aeeae36de94febf42a75f8bf6c55",
+      "url": "https://github.com/Ameke111/til-mix/commit/a8e729a9a329aeeae36de94febf42a75f8bf6c55",
+      "message": "Merge pull request #32 from Ameke111/codex/studio-and-owner-tools\n\nТіл Mix — письменный режим, календарь и панель владельца",
+      "date": "2026-11-18T05:24:37Z"
+    },
+    {
+      "sha": "6442dc72d55173a830dad94ff7cd468d76261e59",
+      "url": "https://github.com/Ameke111/til-mix/commit/6442dc72d55173a830dad94ff7cd468d76261e59",
+      "message": "Switch the site build to esbuild",
+      "date": "2026-11-18T05:23:14Z"
+    },
+    {
+      "sha": "10a1a5256b2909e618bf87fa3a606aa4f5cf9f70",
+      "url": "https://github.com/Ameke111/til-mix/commit/10a1a5256b2909e618bf87fa3a606aa4f5cf9f70",
+      "message": "Store release source with LF line endings",
+      "date": "2026-11-18T05:19:33Z"
+    },
+    {
+      "sha": "c7709bbee19b0143e5df93b82b66ac4094d6d8a1",
+      "url": "https://github.com/Ameke111/til-mix/commit/c7709bbee19b0143e5df93b82b66ac4094d6d8a1",
+      "message": "Normalize line endings in release files",
+      "date": "2026-11-18T05:18:55Z"
+    },
+    {
+      "sha": "5819558c8c76155b625b04e87310ed02a4b7d6f2",
+      "url": "https://github.com/Ameke111/til-mix/commit/5819558c8c76155b625b04e87310ed02a4b7d6f2",
+      "message": "Добавить тренажёр фраз, календарь и панель владельца",
+      "date": "2026-11-18T05:17:34Z"
+    },
+    {
+      "sha": "e143ce71149bf5f91d8112266b0d18e67dd2eb2a",
+      "url": "https://github.com/Ameke111/til-mix/commit/e143ce71149bf5f91d8112266b0d18e67dd2eb2a",
+      "message": "Merge pull request #31 from Ameke111/codex/learning-quests\n\nТіл Mix — задания дня, награды и 12 новых уроков",
+      "date": "2026-11-16T07:41:36Z"
+    },
+    {
+      "sha": "6aff8dc7c9b0761b4b3e1dffe08f68b930282785",
+      "url": "https://github.com/Ameke111/til-mix/commit/6aff8dc7c9b0761b4b3e1dffe08f68b930282785",
+      "message": "Добавить задания дня, награды и 12 уроков",
+      "date": "2026-11-16T07:40:08Z"
+    },
+    {
+      "sha": "c4d97919ab4b62859ecbe362c5996811006ae9a6",
+      "url": "https://github.com/Ameke111/til-mix/commit/c4d97919ab4b62859ecbe362c5996811006ae9a6",
+      "message": "Merge pull request #30 from Ameke111/codex/labs-7-10\n\nЛЗ 7–10 и проверка выпуска Тіл Mix",
+      "date": "2026-11-15T17:42:41Z"
+    },
+    {
+      "sha": "616ea6109bd5fb04fb8571381ec0e8b0eb9941b0",
+      "url": "https://github.com/Ameke111/til-mix/commit/616ea6109bd5fb04fb8571381ec0e8b0eb9941b0",
+      "message": "Record the week 10 course status",
+      "date": "2026-11-15T17:41:15Z"
+    },
+    {
+      "sha": "4eb83529b77810facc87249e7334beb91a2f9c57",
+      "url": "https://github.com/Ameke111/til-mix/commit/4eb83529b77810facc87249e7334beb91a2f9c57",
+      "message": "Keep local build and Python artifacts out of the repository",
+      "date": "2026-11-15T17:40:23Z"
+    },
+    {
+      "sha": "14d35afaa9d4c1f40492005f50b5f46a254ade53",
+      "url": "https://github.com/Ameke111/til-mix/commit/14d35afaa9d4c1f40492005f50b5f46a254ade53",
+      "message": "Add detailed labs 07–10 with measured delivery and security evidence",
+      "date": "2026-11-15T17:39:05Z"
+    },
+    {
+      "sha": "e65c78e2f55058a9df6d6fe95520c297582f1c5e",
+      "url": "https://github.com/Ameke111/til-mix/commit/e65c78e2f55058a9df6d6fe95520c297582f1c5e",
+      "message": "Gate Pages publication with lint, tests and Trivy",
+      "date": "2026-11-15T17:32:20Z"
+    },
+    {
+      "sha": "06abbaa2121eacf52dc8f1a25de424367549c152",
+      "url": "https://github.com/Ameke111/til-mix/commit/06abbaa2121eacf52dc8f1a25de424367549c152",
+      "message": "Add Til Mix accounts, learning backups and feedback forms",
+      "date": "2026-11-15T17:31:54Z"
+    },
+    {
+      "sha": "4c41432afc51d94187d5bb7cb4ff6f4e088c8afe",
+      "url": "https://github.com/Ameke111/til-mix/commit/4c41432afc51d94187d5bb7cb4ff6f4e088c8afe",
+      "message": "Link the 15-week plan from the README",
+      "date": "2026-11-15T17:04:54Z"
+    },
+    {
+      "sha": "43dee17ee80569c326f7eb9b16a91524486b3ada",
+      "url": "https://github.com/Ameke111/til-mix/commit/43dee17ee80569c326f7eb9b16a91524486b3ada",
+      "message": "Set the 15-week September to December schedule",
+      "date": "2026-11-15T17:04:32Z"
+    },
+    {
+      "sha": "42a0f6292e756b0cf7e04864adbfdcc1cfbdc83f",
+      "url": "https://github.com/Ameke111/til-mix/commit/42a0f6292e756b0cf7e04864adbfdcc1cfbdc83f",
+      "message": "Link labs and describe the individual project",
+      "date": "2026-11-15T16:59:25Z"
+    },
+    {
+      "sha": "84742d6949c211690b795f053e7f3237a4bbe315",
+      "url": "https://github.com/Ameke111/til-mix/commit/84742d6949c211690b795f053e7f3237a4bbe315",
+      "message": "Document solo delivery and add detailed labs 04–06",
+      "date": "2026-11-15T16:58:03Z"
+    },
+    {
+      "sha": "f6667bdc2e86459513ef9eff5cd8460de3029ec7",
+      "url": "https://github.com/Ameke111/til-mix/commit/f6667bdc2e86459513ef9eff5cd8460de3029ec7",
+      "message": "Add guided lessons, spaced review and themed quizzes",
+      "date": "2026-11-15T16:45:30Z"
+    },
+    {
+      "sha": "361bcf33697e02e31c9a363d1a6e1d0ef9e72226",
+      "url": "https://github.com/Ameke111/til-mix/commit/361bcf33697e02e31c9a363d1a6e1d0ef9e72226",
+      "message": "Add labs 01–03 and the executed TCO model",
+      "date": "2026-11-15T16:32:49Z"
+    },
+    {
+      "sha": "9b1fa84987b6c545b6cdfb706930d7b15b826889",
+      "url": "https://github.com/Ameke111/til-mix/commit/9b1fa84987b6c545b6cdfb706930d7b15b826889",
+      "message": "Add course wiki",
+      "date": "2026-11-15T16:31:50Z"
+    },
+    {
+      "sha": "5a64d42f878f7d4d5285559d7f8f33b1789764c9",
+      "url": "https://github.com/Ameke111/til-mix/commit/5a64d42f878f7d4d5285559d7f8f33b1789764c9",
+      "message": "Test and publish the Vite build",
+      "date": "2026-11-15T16:26:26Z"
+    },
+    {
+      "sha": "f2494a0c1219734d58af766df8021f2c4999b729",
+      "url": "https://github.com/Ameke111/til-mix/commit/f2494a0c1219734d58af766df8021f2c4999b729",
+      "message": "Create interactive Til Mix pilot",
+      "date": "2026-11-15T16:24:37Z"
+    }
+  ],
+  "workflow_runs": [
+    {
+      "id": 47174742007,
+      "sha": "c99584584ff5a70551d18514f5baa3a4b65e4f88",
+      "name": "Test and publish Til Mix",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-03T18:31:22Z",
+      "updated_at": "2026-12-03T18:32:19Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/47174742007"
+    },
+    {
+      "id": 47169546208,
+      "sha": "e1f8dd76e7b866e3f1d433878a67cb30e31acc49",
+      "name": "Test and publish Til Mix",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-03T18:04:04Z",
+      "updated_at": "2026-12-03T18:05:03Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/47169546208"
+    },
+    {
+      "id": 46359150703,
+      "sha": "cb7719beed2c5031bb4c5e4088ad04a94fd861dd",
+      "name": "Draft weekly PM status",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-30T05:22:29Z",
+      "updated_at": "2026-11-30T05:22:50Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/46359150703"
+    },
+    {
+      "id": 45117919940,
+      "sha": "cb7719beed2c5031bb4c5e4088ad04a94fd861dd",
+      "name": "Draft weekly PM status",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-11-23T05:27:46Z",
+      "updated_at": "2026-11-23T05:28:24Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/45117919940"
+    },
+    {
+      "id": 44706402959,
+      "sha": "4cad195b06939fe3f6d77816f57c6efc47998fcf",
+      "name": "Test and publish Til Mix",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-20T08:55:30Z",
+      "updated_at": "2026-11-20T08:55:53Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/44706402959"
+    },
+    {
+      "id": 44704664957,
+      "sha": "920364b7841219026368863862619c5deaca92f8",
+      "name": "Test and publish Til Mix",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-20T08:42:18Z",
+      "updated_at": "2026-11-20T08:42:57Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/44704664957"
+    },
+    {
+      "id": 44702098488,
+      "sha": "0c752d64d7728cd679a145fb9d138080f5246cb5",
+      "name": "Test and publish Til Mix",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-20T08:23:06Z",
+      "updated_at": "2026-11-20T08:23:47Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/44702098488"
+    },
+    {
+      "id": 44392873090,
+      "sha": "cb7719beed2c5031bb4c5e4088ad04a94fd861dd",
+      "name": "Test and publish Til Mix",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-18T20:36:50Z",
+      "updated_at": "2026-11-18T20:38:09Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/44392873090"
+    },
+    {
+      "id": 44392766420,
+      "sha": "5d0941524ac88954d5394ba4eb4edf31e1b6ed18",
+      "name": "Test and publish Til Mix",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-18T20:36:13Z",
+      "updated_at": "2026-11-18T20:36:44Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/44392766420"
+    },
+    {
+      "id": 44381075640,
+      "sha": "f52b8f0055aca0f36a8e1239d914fda398d00d56",
+      "name": "Test and publish Til Mix",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-18T19:29:29Z",
+      "updated_at": "2026-11-18T19:30:14Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/44381075640"
+    },
+    {
+      "id": 44380963393,
+      "sha": "31fdac839a2c4fbb61766a67dbeb4f1592065f64",
+      "name": "Test and publish Til Mix",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-18T19:28:50Z",
+      "updated_at": "2026-11-18T19:29:22Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/44380963393"
+    },
+    {
+      "id": 44380696338,
+      "sha": "6801b61c9dde02dac012917ee94be531032d4262",
+      "name": "Test and publish Til Mix",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-18T19:27:17Z",
+      "updated_at": "2026-11-18T19:28:09Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/44380696338"
+    },
+    {
+      "id": 44380597091,
+      "sha": "e0f2d06826654b41ab2cf7feb785366c1521a7b6",
+      "name": "Test and publish Til Mix",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-18T19:26:43Z",
+      "updated_at": "2026-11-18T19:27:09Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/44380597091"
+    },
+    {
+      "id": 44378276717,
+      "sha": "572e5769792c892fa00cd78fe1c1036df685a967",
+      "name": "Test and publish Til Mix",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-18T19:13:49Z",
+      "updated_at": "2026-11-18T19:14:48Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/44378276717"
+    },
+    {
+      "id": 44378152763,
+      "sha": "89b7b888d368a1269b647ceccf1c6fc8350d7d91",
+      "name": "Test and publish Til Mix",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-18T19:13:07Z",
+      "updated_at": "2026-11-18T19:13:43Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/44378152763"
+    },
+    {
+      "id": 44377801136,
+      "sha": "8ad6ac86eda8a01a8f993d84a2e119e3d75f4930",
+      "name": "Draft weekly PM status",
+      "event": "workflow_dispatch",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-18T19:11:11Z",
+      "updated_at": "2026-11-18T19:11:35Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/44377801136"
+    },
+    {
+      "id": 44377751034,
+      "sha": "8ad6ac86eda8a01a8f993d84a2e119e3d75f4930",
+      "name": "Test and publish Til Mix",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-18T19:10:55Z",
+      "updated_at": "2026-11-18T19:11:48Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/44377751034"
+    },
+    {
+      "id": 44377605950,
+      "sha": "2234937888fcce8c0f23998e059f07a591f593f8",
+      "name": "Test and publish Til Mix",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-18T19:10:08Z",
+      "updated_at": "2026-11-18T19:10:43Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/44377605950"
+    },
+    {
+      "id": 44374649483,
+      "sha": "b4ebb1a3964f437ddd956124a7a7d1da17c6bfa7",
+      "name": "Test and publish Til Mix",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-18T18:53:48Z",
+      "updated_at": "2026-11-18T18:54:29Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/44374649483"
+    },
+    {
+      "id": 44374524614,
+      "sha": "71727c5eb9e904d500f8e2ef9c90c9afd456a18c",
+      "name": "Test and publish Til Mix",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-18T18:53:06Z",
+      "updated_at": "2026-11-18T18:53:31Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/44374524614"
+    },
+    {
+      "id": 44374230867,
+      "sha": "d2a1b45f59e68f754bfd07f421ca3093830c44b6",
+      "name": "Test and publish Til Mix",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-18T18:51:28Z",
+      "updated_at": "2026-11-18T18:52:16Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/44374230867"
+    },
+    {
+      "id": 44374085277,
+      "sha": "7f8f3daff265ab0f6a3a36bac77c8f053b7bdeaf",
+      "name": "Test and publish Til Mix",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-18T18:50:40Z",
+      "updated_at": "2026-11-18T18:51:01Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/44374085277"
+    },
+    {
+      "id": 44249010627,
+      "sha": "c614afc986532202efcc9aced6defaef6818de2b",
+      "name": "Test and publish Til Mix",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-18T06:07:25Z",
+      "updated_at": "2026-11-18T06:08:20Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/44249010627"
+    },
+    {
+      "id": 44248908271,
+      "sha": "f73450f3e762e6159a5d4b6acfd594d3628bc542",
+      "name": "Test and publish Til Mix",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-18T06:06:34Z",
+      "updated_at": "2026-11-18T06:06:58Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/44248908271"
+    },
+    {
+      "id": 44248285902,
+      "sha": "4306c0ec9d8ef84ce72dbc55e168cbe2bf44545b",
+      "name": "Test and publish Til Mix",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-18T06:01:24Z",
+      "updated_at": "2026-11-18T06:02:01Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/44248285902"
+    },
+    {
+      "id": 44248178383,
+      "sha": "9fdd34f3ea227044802df6c275939ac26945f902",
+      "name": "Test and publish Til Mix",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-18T06:00:34Z",
+      "updated_at": "2026-11-18T06:00:59Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/44248178383"
+    },
+    {
+      "id": 44247428462,
+      "sha": "82d506bbda64997c9453129ec3ef0f35bdc49cf8",
+      "name": "Test and publish Til Mix",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-18T05:54:02Z",
+      "updated_at": "2026-11-18T05:54:44Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/44247428462"
+    },
+    {
+      "id": 44247286598,
+      "sha": "d446c398032169f9851b8792d84e6a68264cd64d",
+      "name": "Test and publish Til Mix",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-18T05:52:46Z",
+      "updated_at": "2026-11-18T05:53:23Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/44247286598"
+    },
+    {
+      "id": 44244062346,
+      "sha": "a8e729a9a329aeeae36de94febf42a75f8bf6c55",
+      "name": "Test and publish Til Mix",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-18T05:24:40Z",
+      "updated_at": "2026-11-18T05:25:30Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/44244062346"
+    },
+    {
+      "id": 44243908859,
+      "sha": "6442dc72d55173a830dad94ff7cd468d76261e59",
+      "name": "Test and publish Til Mix",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-18T05:23:22Z",
+      "updated_at": "2026-11-18T05:23:58Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/44243908859"
+    },
+    {
+      "id": 44243473205,
+      "sha": "10a1a5256b2909e618bf87fa3a606aa4f5cf9f70",
+      "name": "Test and publish Til Mix",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-11-18T05:19:40Z",
+      "updated_at": "2026-11-18T05:19:56Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/44243473205"
+    },
+    {
+      "id": 44243397481,
+      "sha": "c7709bbee19b0143e5df93b82b66ac4094d6d8a1",
+      "name": "Test and publish Til Mix",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-11-18T05:19:01Z",
+      "updated_at": "2026-11-18T05:19:20Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/44243397481"
+    },
+    {
+      "id": 44243301117,
+      "sha": "5819558c8c76155b625b04e87310ed02a4b7d6f2",
+      "name": "Test and publish Til Mix",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-11-18T05:18:11Z",
+      "updated_at": "2026-11-18T05:18:30Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/44243301117"
+    },
+    {
+      "id": 43825600147,
+      "sha": "e143ce71149bf5f91d8112266b0d18e67dd2eb2a",
+      "name": "Test and publish Til Mix",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-16T07:41:39Z",
+      "updated_at": "2026-11-16T07:42:38Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/43825600147"
+    },
+    {
+      "id": 43825492375,
+      "sha": "6aff8dc7c9b0761b4b3e1dffe08f68b930282785",
+      "name": "Test and publish Til Mix",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-16T07:40:40Z",
+      "updated_at": "2026-11-16T07:41:08Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/43825492375"
+    },
+    {
+      "id": 43742639000,
+      "sha": "c4d97919ab4b62859ecbe362c5996811006ae9a6",
+      "name": "Test and publish Til Mix",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-15T17:42:43Z",
+      "updated_at": "2026-11-15T17:43:28Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/43742639000"
+    },
+    {
+      "id": 43742509157,
+      "sha": "616ea6109bd5fb04fb8571381ec0e8b0eb9941b0",
+      "name": "Test and publish Til Mix",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-15T17:41:20Z",
+      "updated_at": "2026-11-15T17:41:47Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/43742509157"
+    },
+    {
+      "id": 43742429499,
+      "sha": "4eb83529b77810facc87249e7334beb91a2f9c57",
+      "name": "Test and publish Til Mix",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-15T17:40:29Z",
+      "updated_at": "2026-11-15T17:40:56Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/43742429499"
+    },
+    {
+      "id": 43742348426,
+      "sha": "14d35afaa9d4c1f40492005f50b5f46a254ade53",
+      "name": "Test and publish Til Mix",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-15T17:39:38Z",
+      "updated_at": "2026-11-15T17:40:06Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/43742348426"
+    },
+    {
+      "id": 43741667460,
+      "sha": "e65c78e2f55058a9df6d6fe95520c297582f1c5e",
+      "name": "Test and publish Til Mix",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-15T17:32:23Z",
+      "updated_at": "2026-11-15T17:33:11Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/43741667460"
+    },
+    {
+      "id": 43741630134,
+      "sha": "06abbaa2121eacf52dc8f1a25de424367549c152",
+      "name": "Test and publish Til Mix",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-15T17:32:01Z",
+      "updated_at": "2026-11-15T17:32:32Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/43741630134"
+    },
+    {
+      "id": 43739069774,
+      "sha": "4c41432afc51d94187d5bb7cb4ff6f4e088c8afe",
+      "name": "Test and publish Til Mix",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-15T17:04:57Z",
+      "updated_at": "2026-11-15T17:05:26Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/43739069774"
+    },
+    {
+      "id": 43739040173,
+      "sha": "43dee17ee80569c326f7eb9b16a91524486b3ada",
+      "name": "Test and publish Til Mix",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-15T17:04:38Z",
+      "updated_at": "2026-11-15T17:05:06Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/43739040173"
+    },
+    {
+      "id": 43738531491,
+      "sha": "42a0f6292e756b0cf7e04864adbfdcc1cfbdc83f",
+      "name": "Test and publish Til Mix",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-15T16:59:27Z",
+      "updated_at": "2026-11-15T17:00:05Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/43738531491"
+    },
+    {
+      "id": 43738416595,
+      "sha": "84742d6949c211690b795f053e7f3237a4bbe315",
+      "name": "Test and publish Til Mix",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-15T16:58:10Z",
+      "updated_at": "2026-11-15T16:58:49Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/43738416595"
+    },
+    {
+      "id": 43737267962,
+      "sha": "f6667bdc2e86459513ef9eff5cd8460de3029ec7",
+      "name": "Test and publish Til Mix",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-15T16:45:34Z",
+      "updated_at": "2026-11-15T16:46:01Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/43737267962"
+    },
+    {
+      "id": 43736082150,
+      "sha": "361bcf33697e02e31c9a363d1a6e1d0ef9e72226",
+      "name": "Test and publish Til Mix",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-15T16:32:53Z",
+      "updated_at": "2026-11-15T16:33:22Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/43736082150"
+    },
+    {
+      "id": 43735985755,
+      "sha": "9b1fa84987b6c545b6cdfb706930d7b15b826889",
+      "name": "Test and publish Til Mix",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-15T16:31:52Z",
+      "updated_at": "2026-11-15T16:32:18Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/43735985755"
+    },
+    {
+      "id": 43735489366,
+      "sha": "5a64d42f878f7d4d5285559d7f8f33b1789764c9",
+      "name": "Test and publish Til Mix",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-15T16:26:32Z",
+      "updated_at": "2026-11-15T16:27:05Z",
+      "url": "https://github.com/Ameke111/til-mix/actions/runs/43735489366"
+    }
+  ],
+  "branch_protection": {
+    "url": "https://api.github.com/repos/Ameke111/til-mix/branches/main/protection",
+    "required_status_checks": {
+      "url": "https://api.github.com/repos/Ameke111/til-mix/branches/main/protection/required_status_checks",
+      "strict": false,
+      "contexts": [],
+      "contexts_url": "https://api.github.com/repos/Ameke111/til-mix/branches/main/protection/required_status_checks/contexts",
+      "checks": []
+    },
+    "required_pull_request_reviews": {
+      "url": "https://api.github.com/repos/Ameke111/til-mix/branches/main/protection/required_pull_request_reviews",
+      "dismiss_stale_reviews": false,
+      "require_code_owner_reviews": false,
+      "require_last_push_approval": false,
+      "required_approving_review_count": 0
+    },
+    "required_signatures": {
+      "url": "https://api.github.com/repos/Ameke111/til-mix/branches/main/protection/required_signatures",
+      "enabled": false
+    },
+    "enforce_admins": {
+      "url": "https://api.github.com/repos/Ameke111/til-mix/branches/main/protection/enforce_admins",
+      "enabled": false
+    },
+    "required_linear_history": {
+      "enabled": false
+    },
+    "allow_force_pushes": {
+      "enabled": false
+    },
+    "allow_deletions": {
+      "enabled": false
+    },
+    "block_creations": {
+      "enabled": false
+    },
+    "required_conversation_resolution": {
+      "enabled": false
+    },
+    "lock_branch": {
+      "enabled": false
+    },
+    "allow_fork_syncing": {
+      "enabled": false
+    }
+  },
+  "project_board": {
+    "unavailable": true,
+    "errors": [
+      "Your token has not been granted the required scopes to execute this query. The 'projectV2' field requires one of the following scopes: ['read:project'], but your token has only been granted the: ['gist', 'repo', 'workflow'] scopes. Please modify your token's scopes at: https://github.com/settings/tokens.",
+      "Your token has not been granted the required scopes to execute this query. The 'title' field requires one of the following scopes: ['read:project'], but your token has only been granted the: ['gist', 'repo', 'workflow'] scopes. Please modify your token's scopes at: https://github.com/settings/tokens.",
+      "Your token has not been granted the required scopes to execute this query. The 'url' field requires one of the following scopes: ['read:project'], but your token has only been granted the: ['gist', 'repo', 'workflow'] scopes. Please modify your token's scopes at: https://github.com/settings/tokens.",
+      "Your token has not been granted the required scopes to execute this query. The 'name' field requires one of the following scopes: ['read:project'], but your token has only been granted the: ['gist', 'repo', 'workflow'] scopes. Please modify your token's scopes at: https://github.com/settings/tokens.",
+      "Your token has not been granted the required scopes to execute this query. The 'dataType' field requires one of the following scopes: ['read:project'], but your token has only been granted the: ['gist', 'repo', 'workflow'] scopes. Please modify your token's scopes at: https://github.com/settings/tokens.",
+      "Your token has not been granted the required scopes to execute this query. The 'name' field requires one of the following scopes: ['read:project'], but your token has only been granted the: ['gist', 'repo', 'workflow'] scopes. Please modify your token's scopes at: https://github.com/settings/tokens.",
+      "Your token has not been granted the required scopes to execute this query. The 'dataType' field requires one of the following scopes: ['read:project'], but your token has only been granted the: ['gist', 'repo', 'workflow'] scopes. Please modify your token's scopes at: https://github.com/settings/tokens.",
+      "Your token has not been granted the required scopes to execute this query. The 'name' field requires one of the following scopes: ['read:project'], but your token has only been granted the: ['gist', 'repo', 'workflow'] scopes. Please modify your token's scopes at: https://github.com/settings/tokens.",
+      "Your token has not been granted the required scopes to execute this query. The 'name' field requires one of the following scopes: ['read:project'], but your token has only been granted the: ['gist', 'repo', 'workflow'] scopes. Please modify your token's scopes at: https://github.com/settings/tokens.",
+      "Your token has not been granted the required scopes to execute this query. The 'name' field requires one of the following scopes: ['read:project'], but your token has only been granted the: ['gist', 'repo', 'workflow'] scopes. Please modify your token's scopes at: https://github.com/settings/tokens.",
+      "Your token has not been granted the required scopes to execute this query. The 'text' field requires one of the following scopes: ['read:project'], but your token has only been granted the: ['gist', 'repo', 'workflow'] scopes. Please modify your token's scopes at: https://github.com/settings/tokens.",
+      "Your token has not been granted the required scopes to execute this query. The 'name' field requires one of the following scopes: ['read:project'], but your token has only been granted the: ['gist', 'repo', 'workflow'] scopes. Please modify your token's scopes at: https://github.com/settings/tokens.",
+      "Your token has not been granted the required scopes to execute this query. The 'number' field requires one of the following scopes: ['read:project'], but your token has only been granted the: ['gist', 'repo', 'workflow'] scopes. Please modify your token's scopes at: https://github.com/settings/tokens.",
+      "Your token has not been granted the required scopes to execute this query. The 'name' field requires one of the following scopes: ['read:project'], but your token has only been granted the: ['gist', 'repo', 'workflow'] scopes. Please modify your token's scopes at: https://github.com/settings/tokens."
+    ]
+  },
+  "deployments": [
+    {
+      "id": 7895561108,
+      "sha": "cb7719beed2c5031bb4c5e4088ad04a94fd861dd",
+      "created_at": "2026-11-18T20:37:35Z",
+      "statuses": [
+        {
+          "state": "success",
+          "at": "2026-11-18T20:38:10Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44392873090/job/135115333291"
+        },
+        {
+          "state": "in_progress",
+          "at": "2026-11-18T20:37:40Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44392873090/job/135115333291"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-18T20:37:38Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44392873090/job/135115333291"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-18T20:37:37Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44392873090/job/135115333291"
+        },
+        {
+          "state": "waiting",
+          "at": "2026-11-18T20:37:36Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44392873090/job/135115333291"
+        }
+      ]
+    },
+    {
+      "id": 7893958419,
+      "sha": "f52b8f0055aca0f36a8e1239d914fda398d00d56",
+      "created_at": "2026-11-18T19:29:58Z",
+      "statuses": [
+        {
+          "state": "inactive",
+          "at": "2026-11-18T20:38:11Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44381075640/job/135073447406"
+        },
+        {
+          "state": "success",
+          "at": "2026-11-18T19:30:14Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44381075640/job/135073447406"
+        },
+        {
+          "state": "in_progress",
+          "at": "2026-11-18T19:30:04Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44381075640/job/135073447406"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-18T19:30:01Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44381075640/job/135073447406"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-18T19:30:00Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44381075640/job/135073447406"
+        },
+        {
+          "state": "waiting",
+          "at": "2026-11-18T19:29:59Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44381075640/job/135073447406"
+        }
+      ]
+    },
+    {
+      "id": 7893909835,
+      "sha": "6801b61c9dde02dac012917ee94be531032d4262",
+      "created_at": "2026-11-18T19:27:52Z",
+      "statuses": [
+        {
+          "state": "inactive",
+          "at": "2026-11-18T19:30:16Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44380696338/job/135072142574"
+        },
+        {
+          "state": "success",
+          "at": "2026-11-18T19:28:08Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44380696338/job/135072142574"
+        },
+        {
+          "state": "in_progress",
+          "at": "2026-11-18T19:27:58Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44380696338/job/135072142574"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-18T19:27:55Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44380696338/job/135072142574"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-18T19:27:55Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44380696338/job/135072142574"
+        },
+        {
+          "state": "waiting",
+          "at": "2026-11-18T19:27:54Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44380696338/job/135072142574"
+        }
+      ]
+    },
+    {
+      "id": 7893576579,
+      "sha": "572e5769792c892fa00cd78fe1c1036df685a967",
+      "created_at": "2026-11-18T19:14:24Z",
+      "statuses": [
+        {
+          "state": "inactive",
+          "at": "2026-11-18T19:28:10Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44378276717/job/135063556363"
+        },
+        {
+          "state": "success",
+          "at": "2026-11-18T19:14:48Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44378276717/job/135063556363"
+        },
+        {
+          "state": "in_progress",
+          "at": "2026-11-18T19:14:30Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44378276717/job/135063556363"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-18T19:14:27Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44378276717/job/135063556363"
+        },
+        {
+          "state": "waiting",
+          "at": "2026-11-18T19:14:25Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44378276717/job/135063556363"
+        }
+      ]
+    },
+    {
+      "id": 7893507651,
+      "sha": "8ad6ac86eda8a01a8f993d84a2e119e3d75f4930",
+      "created_at": "2026-11-18T19:11:33Z",
+      "statuses": [
+        {
+          "state": "inactive",
+          "at": "2026-11-18T19:14:49Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44377751034/job/135061738538"
+        },
+        {
+          "state": "success",
+          "at": "2026-11-18T19:11:48Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44377751034/job/135061738538"
+        },
+        {
+          "state": "in_progress",
+          "at": "2026-11-18T19:11:39Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44377751034/job/135061738538"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-18T19:11:37Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44377751034/job/135061738538"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-18T19:11:37Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44377751034/job/135061738538"
+        },
+        {
+          "state": "waiting",
+          "at": "2026-11-18T19:11:35Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44377751034/job/135061738538"
+        }
+      ]
+    },
+    {
+      "id": 7893078978,
+      "sha": "b4ebb1a3964f437ddd956124a7a7d1da17c6bfa7",
+      "created_at": "2026-11-18T18:54:11Z",
+      "statuses": [
+        {
+          "state": "inactive",
+          "at": "2026-11-18T19:11:49Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44374649483/job/135050646182"
+        },
+        {
+          "state": "success",
+          "at": "2026-11-18T18:54:30Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44374649483/job/135050646182"
+        },
+        {
+          "state": "in_progress",
+          "at": "2026-11-18T18:54:17Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44374649483/job/135050646182"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-18T18:54:14Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44374649483/job/135050646182"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-18T18:54:14Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44374649483/job/135050646182"
+        },
+        {
+          "state": "waiting",
+          "at": "2026-11-18T18:54:12Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44374649483/job/135050646182"
+        }
+      ]
+    },
+    {
+      "id": 7893026615,
+      "sha": "d2a1b45f59e68f754bfd07f421ca3093830c44b6",
+      "created_at": "2026-11-18T18:51:59Z",
+      "statuses": [
+        {
+          "state": "inactive",
+          "at": "2026-11-18T18:54:31Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44374230867/job/135049259270"
+        },
+        {
+          "state": "success",
+          "at": "2026-11-18T18:52:16Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44374230867/job/135049259270"
+        },
+        {
+          "state": "in_progress",
+          "at": "2026-11-18T18:52:05Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44374230867/job/135049259270"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-18T18:52:02Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44374230867/job/135049259270"
+        },
+        {
+          "state": "waiting",
+          "at": "2026-11-18T18:52:01Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44374230867/job/135049259270"
+        }
+      ]
+    },
+    {
+      "id": 7875664207,
+      "sha": "c614afc986532202efcc9aced6defaef6818de2b",
+      "created_at": "2026-11-18T06:07:59Z",
+      "statuses": [
+        {
+          "state": "inactive",
+          "at": "2026-11-18T18:52:18Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44249010627/job/134615051770"
+        },
+        {
+          "state": "success",
+          "at": "2026-11-18T06:08:20Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44249010627/job/134615051770"
+        },
+        {
+          "state": "in_progress",
+          "at": "2026-11-18T06:08:05Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44249010627/job/134615051770"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-18T06:08:03Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44249010627/job/134615051770"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-18T06:08:02Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44249010627/job/134615051770"
+        },
+        {
+          "state": "waiting",
+          "at": "2026-11-18T06:08:01Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44249010627/job/134615051770"
+        }
+      ]
+    },
+    {
+      "id": 7875566076,
+      "sha": "4306c0ec9d8ef84ce72dbc55e168cbe2bf44545b",
+      "created_at": "2026-11-18T06:01:47Z",
+      "statuses": [
+        {
+          "state": "inactive",
+          "at": "2026-11-18T06:08:22Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44248285902/job/134612598942"
+        },
+        {
+          "state": "success",
+          "at": "2026-11-18T06:02:01Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44248285902/job/134612598942"
+        },
+        {
+          "state": "in_progress",
+          "at": "2026-11-18T06:01:52Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44248285902/job/134612598942"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-18T06:01:50Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44248285902/job/134612598942"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-18T06:01:49Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44248285902/job/134612598942"
+        },
+        {
+          "state": "waiting",
+          "at": "2026-11-18T06:01:48Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44248285902/job/134612598942"
+        }
+      ]
+    },
+    {
+      "id": 7875458140,
+      "sha": "82d506bbda64997c9453129ec3ef0f35bdc49cf8",
+      "created_at": "2026-11-18T05:54:26Z",
+      "statuses": [
+        {
+          "state": "inactive",
+          "at": "2026-11-18T06:02:02Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44247428462/job/134609801592"
+        },
+        {
+          "state": "success",
+          "at": "2026-11-18T05:54:44Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44247428462/job/134609801592"
+        },
+        {
+          "state": "in_progress",
+          "at": "2026-11-18T05:54:32Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44247428462/job/134609801592"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-18T05:54:30Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44247428462/job/134609801592"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-18T05:54:29Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44247428462/job/134609801592"
+        },
+        {
+          "state": "waiting",
+          "at": "2026-11-18T05:54:28Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44247428462/job/134609801592"
+        }
+      ]
+    },
+    {
+      "id": 7875036438,
+      "sha": "a8e729a9a329aeeae36de94febf42a75f8bf6c55",
+      "created_at": "2026-11-18T05:25:14Z",
+      "statuses": [
+        {
+          "state": "inactive",
+          "at": "2026-11-18T05:54:46Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44244062346/job/134598821031"
+        },
+        {
+          "state": "success",
+          "at": "2026-11-18T05:25:31Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44244062346/job/134598821031"
+        },
+        {
+          "state": "in_progress",
+          "at": "2026-11-18T05:25:20Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44244062346/job/134598821031"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-18T05:25:17Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44244062346/job/134598821031"
+        },
+        {
+          "state": "waiting",
+          "at": "2026-11-18T05:25:15Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/44244062346/job/134598821031"
+        }
+      ]
+    },
+    {
+      "id": 7818277925,
+      "sha": "e143ce71149bf5f91d8112266b0d18e67dd2eb2a",
+      "created_at": "2026-11-16T07:42:22Z",
+      "statuses": [
+        {
+          "state": "inactive",
+          "at": "2026-11-18T05:25:32Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43825600147/job/133158849187"
+        },
+        {
+          "state": "success",
+          "at": "2026-11-16T07:42:38Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43825600147/job/133158849187"
+        },
+        {
+          "state": "in_progress",
+          "at": "2026-11-16T07:42:27Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43825600147/job/133158849187"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-16T07:42:25Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43825600147/job/133158849187"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-16T07:42:24Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43825600147/job/133158849187"
+        },
+        {
+          "state": "waiting",
+          "at": "2026-11-16T07:42:23Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43825600147/job/133158849187"
+        }
+      ]
+    },
+    {
+      "id": 7807314699,
+      "sha": "c4d97919ab4b62859ecbe362c5996811006ae9a6",
+      "created_at": "2026-11-15T17:43:14Z",
+      "statuses": [
+        {
+          "state": "inactive",
+          "at": "2026-11-16T07:42:39Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43742639000/job/132899091114"
+        },
+        {
+          "state": "success",
+          "at": "2026-11-15T17:43:28Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43742639000/job/132899091114"
+        },
+        {
+          "state": "in_progress",
+          "at": "2026-11-15T17:43:19Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43742639000/job/132899091114"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-15T17:43:17Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43742639000/job/132899091114"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-15T17:43:16Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43742639000/job/132899091114"
+        },
+        {
+          "state": "waiting",
+          "at": "2026-11-15T17:43:15Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43742639000/job/132899091114"
+        }
+      ]
+    },
+    {
+      "id": 7807182481,
+      "sha": "e65c78e2f55058a9df6d6fe95520c297582f1c5e",
+      "created_at": "2026-11-15T17:32:52Z",
+      "statuses": [
+        {
+          "state": "inactive",
+          "at": "2026-11-15T17:43:29Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43741667460/job/132896104365"
+        },
+        {
+          "state": "success",
+          "at": "2026-11-15T17:33:11Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43741667460/job/132896104365"
+        },
+        {
+          "state": "in_progress",
+          "at": "2026-11-15T17:32:57Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43741667460/job/132896104365"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-15T17:32:55Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43741667460/job/132896104365"
+        },
+        {
+          "state": "waiting",
+          "at": "2026-11-15T17:32:53Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43741667460/job/132896104365"
+        }
+      ]
+    },
+    {
+      "id": 7807174250,
+      "sha": "06abbaa2121eacf52dc8f1a25de424367549c152",
+      "created_at": "2026-11-15T17:32:16Z",
+      "statuses": [
+        {
+          "state": "inactive",
+          "at": "2026-11-15T17:33:13Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43741630134/job/132895921417"
+        },
+        {
+          "state": "success",
+          "at": "2026-11-15T17:32:32Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43741630134/job/132895921417"
+        },
+        {
+          "state": "in_progress",
+          "at": "2026-11-15T17:32:21Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43741630134/job/132895921417"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-15T17:32:18Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43741630134/job/132895921417"
+        },
+        {
+          "state": "waiting",
+          "at": "2026-11-15T17:32:17Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43741630134/job/132895921417"
+        }
+      ]
+    },
+    {
+      "id": 7806815942,
+      "sha": "4c41432afc51d94187d5bb7cb4ff6f4e088c8afe",
+      "created_at": "2026-11-15T17:05:13Z",
+      "statuses": [
+        {
+          "state": "inactive",
+          "at": "2026-11-15T17:32:33Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43739069774/job/132888089892"
+        },
+        {
+          "state": "success",
+          "at": "2026-11-15T17:05:26Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43739069774/job/132888089892"
+        },
+        {
+          "state": "in_progress",
+          "at": "2026-11-15T17:05:18Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43739069774/job/132888089892"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-15T17:05:15Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43739069774/job/132888089892"
+        },
+        {
+          "state": "waiting",
+          "at": "2026-11-15T17:05:14Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43739069774/job/132888089892"
+        }
+      ]
+    },
+    {
+      "id": 7806810772,
+      "sha": "43dee17ee80569c326f7eb9b16a91524486b3ada",
+      "created_at": "2026-11-15T17:04:51Z",
+      "statuses": [
+        {
+          "state": "inactive",
+          "at": "2026-11-15T17:05:27Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43739040173/job/132887980517"
+        },
+        {
+          "state": "success",
+          "at": "2026-11-15T17:05:06Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43739040173/job/132887980517"
+        },
+        {
+          "state": "in_progress",
+          "at": "2026-11-15T17:04:56Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43739040173/job/132887980517"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-15T17:04:53Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43739040173/job/132887980517"
+        },
+        {
+          "state": "waiting",
+          "at": "2026-11-15T17:04:52Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43739040173/job/132887980517"
+        }
+      ]
+    },
+    {
+      "id": 7806742986,
+      "sha": "42a0f6292e756b0cf7e04864adbfdcc1cfbdc83f",
+      "created_at": "2026-11-15T16:59:51Z",
+      "statuses": [
+        {
+          "state": "inactive",
+          "at": "2026-11-15T17:05:07Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43738531491/job/132886505301"
+        },
+        {
+          "state": "success",
+          "at": "2026-11-15T17:00:06Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43738531491/job/132886505301"
+        },
+        {
+          "state": "in_progress",
+          "at": "2026-11-15T16:59:57Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43738531491/job/132886505301"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-15T16:59:54Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43738531491/job/132886505301"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-15T16:59:54Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43738531491/job/132886505301"
+        },
+        {
+          "state": "waiting",
+          "at": "2026-11-15T16:59:53Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43738531491/job/132886505301"
+        }
+      ]
+    },
+    {
+      "id": 7806728734,
+      "sha": "84742d6949c211690b795f053e7f3237a4bbe315",
+      "created_at": "2026-11-15T16:58:35Z",
+      "statuses": [
+        {
+          "state": "inactive",
+          "at": "2026-11-15T17:00:07Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43738416595/job/132886159470"
+        },
+        {
+          "state": "success",
+          "at": "2026-11-15T16:58:49Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43738416595/job/132886159470"
+        },
+        {
+          "state": "in_progress",
+          "at": "2026-11-15T16:58:40Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43738416595/job/132886159470"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-15T16:58:38Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43738416595/job/132886159470"
+        },
+        {
+          "state": "waiting",
+          "at": "2026-11-15T16:58:36Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43738416595/job/132886159470"
+        }
+      ]
+    },
+    {
+      "id": 7806573882,
+      "sha": "f6667bdc2e86459513ef9eff5cd8460de3029ec7",
+      "created_at": "2026-11-15T16:45:47Z",
+      "statuses": [
+        {
+          "state": "inactive",
+          "at": "2026-11-15T16:58:50Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43737267962/job/132882575582"
+        },
+        {
+          "state": "success",
+          "at": "2026-11-15T16:46:01Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43737267962/job/132882575582"
+        },
+        {
+          "state": "in_progress",
+          "at": "2026-11-15T16:45:53Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43737267962/job/132882575582"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-15T16:45:50Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43737267962/job/132882575582"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-15T16:45:50Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43737267962/job/132882575582"
+        },
+        {
+          "state": "waiting",
+          "at": "2026-11-15T16:45:48Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43737267962/job/132882575582"
+        }
+      ]
+    },
+    {
+      "id": 7806413207,
+      "sha": "361bcf33697e02e31c9a363d1a6e1d0ef9e72226",
+      "created_at": "2026-11-15T16:33:04Z",
+      "statuses": [
+        {
+          "state": "inactive",
+          "at": "2026-11-15T16:46:03Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43736082150/job/132878926380"
+        },
+        {
+          "state": "success",
+          "at": "2026-11-15T16:33:22Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43736082150/job/132878926380"
+        },
+        {
+          "state": "in_progress",
+          "at": "2026-11-15T16:33:09Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43736082150/job/132878926380"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-15T16:33:07Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43736082150/job/132878926380"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-15T16:33:07Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43736082150/job/132878926380"
+        },
+        {
+          "state": "waiting",
+          "at": "2026-11-15T16:33:05Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43736082150/job/132878926380"
+        }
+      ]
+    },
+    {
+      "id": 7806400070,
+      "sha": "9b1fa84987b6c545b6cdfb706930d7b15b826889",
+      "created_at": "2026-11-15T16:32:04Z",
+      "statuses": [
+        {
+          "state": "inactive",
+          "at": "2026-11-15T16:33:24Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43735985755/job/132878630369"
+        },
+        {
+          "state": "success",
+          "at": "2026-11-15T16:32:18Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43735985755/job/132878630369"
+        },
+        {
+          "state": "in_progress",
+          "at": "2026-11-15T16:32:09Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43735985755/job/132878630369"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-15T16:32:07Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43735985755/job/132878630369"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-15T16:32:06Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43735985755/job/132878630369"
+        },
+        {
+          "state": "waiting",
+          "at": "2026-11-15T16:32:05Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43735985755/job/132878630369"
+        }
+      ]
+    },
+    {
+      "id": 7806334061,
+      "sha": "5a64d42f878f7d4d5285559d7f8f33b1789764c9",
+      "created_at": "2026-11-15T16:26:46Z",
+      "statuses": [
+        {
+          "state": "inactive",
+          "at": "2026-11-15T16:32:19Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43735489366/job/132877108945"
+        },
+        {
+          "state": "success",
+          "at": "2026-11-15T16:27:05Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43735489366/job/132877108945"
+        },
+        {
+          "state": "in_progress",
+          "at": "2026-11-15T16:26:53Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43735489366/job/132877108945"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-15T16:26:50Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43735489366/job/132877108945"
+        },
+        {
+          "state": "queued",
+          "at": "2026-11-15T16:26:50Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43735489366/job/132877108945"
+        },
+        {
+          "state": "waiting",
+          "at": "2026-11-15T16:26:48Z",
+          "url": "https://github.com/Ameke111/til-mix/actions/runs/43735489366/job/132877108945"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {
+            "teardown": {
+                "name": "teardown",
+                "path": "::teardown",
+                "id": "a8a9942382e8ffe2e56ef29e664b8229",
+                "groups": {},
+                "checks": {
+                    "disposable account removed": {
+                        "path": "::teardown::disposable account removed",
+                        "id": "996c4c1b06b6ae4235efa5219ebfab52",
+                        "passes": 1,
+                        "fails": 0,
+                        "name": "disposable account removed"
+                    }
+                }
+            }
+        },
+        "checks": {
+            "login succeeds": {
+                "path": "::login succeeds",
+                "id": "1dc3c00c7560ae4f3a759dbb4b68502c",
+                "passes": 4,
+                "fails": 0,
+                "name": "login succeeds"
+            }
+        }
+    },
+    "metrics": {
+        "http_req_receiving": {
+            "max": 1.493978,
+            "p(90)": 0.856222,
+            "p(95)": 1.1751,
+            "avg": 0.4081675,
+            "min": 0.147741,
+            "med": 0.199179
+        },
+        "vus": {
+            "min": 0,
+            "max": 0,
+            "value": 0
+        },
+        "vus_max": {
+            "value": 2,
+            "min": 2,
+            "max": 2
+        },
+        "http_req_duration{expected_response:true}": {
+            "p(95)": 366.85269025,
+            "avg": 302.12408516666665,
+            "min": 248.604063,
+            "med": 295.808863,
+            "max": 379.126049,
+            "p(90)": 354.5793315
+        },
+        "http_req_connecting": {
+            "avg": 1.5059553333333335,
+            "min": 0,
+            "med": 1.973007,
+            "max": 2.55575,
+            "p(90)": 2.544859,
+            "p(95)": 2.5503045
+        },
+        "http_req_duration": {
+            "avg": 302.12408516666665,
+            "min": 248.604063,
+            "med": 295.808863,
+            "max": 379.126049,
+            "p(90)": 354.5793315,
+            "p(95)": 366.85269025,
+            "thresholds": {
+                "p(95)<1200": false
+            }
+        },
+        "iteration_duration": {
+            "avg": 294.22282975,
+            "min": 251.540159,
+            "med": 297.48345800000004,
+            "max": 330.384244,
+            "p(90)": 326.26418440000003,
+            "p(95)": 328.32421420000003
+        },
+        "http_req_tls_handshaking": {
+            "avg": 0,
+            "min": 0,
+            "med": 0,
+            "max": 0,
+            "p(90)": 0,
+            "p(95)": 0
+        },
+        "http_req_waiting": {
+            "avg": 301.6352783333333,
+            "min": 248.293131,
+            "med": 294.9167905,
+            "max": 378.823473,
+            "p(90)": 354.2959775,
+            "p(95)": 366.55972525
+        },
+        "iterations": {
+            "count": 4,
+            "rate": 3.1719109975223
+        },
+        "http_req_sending": {
+            "med": 0.084541,
+            "max": 0.098833,
+            "p(90)": 0.0987455,
+            "p(95)": 0.09878925,
+            "avg": 0.08063933333333334,
+            "min": 0.043593
+        },
+        "data_received": {
+            "count": 4930,
+            "rate": 3909.3803044462347
+        },
+        "http_req_blocked": {
+            "min": 0.003407,
+            "med": 2.5212475000000003,
+            "max": 4.976123,
+            "p(90)": 3.8075555000000003,
+            "p(95)": 4.39183925,
+            "avg": 2.1117468333333336
+        },
+        "data_sent": {
+            "count": 1536,
+            "rate": 1218.0138230485632
+        },
+        "http_reqs": {
+            "count": 6,
+            "rate": 4.75786649628345
+        },
+        "http_req_failed": {
+            "fails": 6,
+            "passes": 0,
+            "thresholds": {
+                "rate==0": false
+            },
+            "value": 0
+        },
+        "checks": {
+            "fails": 0,
+            "passes": 5,
+            "thresholds": {
+                "rate==1": false
+            },
+            "value": 1
+        }
+    },
+    "setup_data": {
+        "cookie": "til_session=adrA51A7hm06wETPPthounJbbqla-MjbvjruQ1KokwY",
+        "login": "k6_1796324886148",
+        "password": "synthetic-load-passphrase"
+    }
+}

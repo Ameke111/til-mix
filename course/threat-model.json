@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "summary": {
-    "title": "Тіл Mix · Аккаунт и прогресс",
+    "title": "Тіл Mix · Аккаунт, PostgreSQL и локальный ИИ",
     "owner": "Ameke111",
-    "description": "STRIDE для учебного Node.js и SQLite. Публичный Pages не имеет API. Анализ 15.11.2026.",
+    "description": "Текущая среда: Node.js, PostgreSQL 18, Docker, приватная Qolda. Базовая диаграмма аккаунта сохранена; расширение границ/STRIDE/данных: course/current-architecture.md, 04.12.2026. Исторический SQLite-срез: history-2026-11/threat-model.json.",
     "id": 0
   },
   "detail": {

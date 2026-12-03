@@ -1,0 +1,25 @@
+{
+  "captured_utc": "2026-12-03T19:26:14.168Z",
+  "source_sha": null,
+  "limitation": "HTTP and asset checks only. Does not execute a lesson, API account, microphone or model.",
+  "checks": [
+    {
+      "kind": "page",
+      "url": "https://ameke111.github.io/til-mix/",
+      "status": 200,
+      "bytes": 29065
+    },
+    {
+      "kind": "asset",
+      "url": "https://ameke111.github.io/til-mix/assets/site-VJPIPK57.css",
+      "status": 200,
+      "bytes": 55583
+    },
+    {
+      "kind": "asset",
+      "url": "https://ameke111.github.io/til-mix/assets/app-O2N77RZP.js",
+      "status": 200,
+      "bytes": 160100
+    }
+  ]
+}

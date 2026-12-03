@@ -1,0 +1,49 @@
+{
+  "captured_utc": "2026-12-03T19:15:20.555Z",
+  "source": "2026-12-03T18:57:57.786Z",
+  "note": "Two actual calendar windows, reconstructed retrospectively. This does not establish that sprint ceremonies occurred.",
+  "outputs": [
+    {
+      "start_inclusive": "2026-11-16T00:00:00+05:00",
+      "end_exclusive": "2026-11-22T19:00:00.000Z",
+      "facts": {
+        "completed": 0,
+        "issue_numbers": [],
+        "issue_numbers_complete": true,
+        "mean_seconds": null,
+        "p85_seconds": null
+      },
+      "model_draft": "Завершено: 0\nЗадачи: []\nСреднее: нет данных с\nP85: нет данных с\nСледующий шаг: нет данных",
+      "generation_ms": 1617,
+      "usage": {
+        "completion_tokens": 41,
+        "prompt_tokens": 165,
+        "total_tokens": 206,
+        "prompt_tokens_details": {
+          "cached_tokens": 3
+        }
+      }
+    },
+    {
+      "start_inclusive": "2026-11-23T00:00:00+05:00",
+      "end_exclusive": "2026-11-29T19:00:00.000Z",
+      "facts": {
+        "completed": 0,
+        "issue_numbers": [],
+        "issue_numbers_complete": true,
+        "mean_seconds": null,
+        "p85_seconds": null
+      },
+      "model_draft": "Завершено: 0\nЗадачи: []\nСреднее: нет данных с\nP85: нет данных с\nСледующий шаг: нет данных",
+      "generation_ms": 1107,
+      "usage": {
+        "completion_tokens": 41,
+        "prompt_tokens": 165,
+        "total_tokens": 206,
+        "prompt_tokens_details": {
+          "cached_tokens": 164
+        }
+      }
+    }
+  ]
+}

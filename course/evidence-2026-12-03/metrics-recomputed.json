@@ -1,0 +1,229 @@
+{
+  "captured_utc": "2026-12-03T18:57:57.786Z",
+  "weeks": [
+    {
+      "start_inclusive": "2026-11-16T00:00:00+05:00",
+      "end_exclusive": "2026-11-23T00:00:00+05:00",
+      "completed": 0,
+      "mean_issue_lifetime_seconds": null,
+      "p85_issue_lifetime_seconds": null,
+      "issue_numbers": [],
+      "branch_commits": 48,
+      "commit_shas": [
+        "4cad195b06939fe3f6d77816f57c6efc47998fcf",
+        "920364b7841219026368863862619c5deaca92f8",
+        "0c752d64d7728cd679a145fb9d138080f5246cb5",
+        "fd697859e63541971d4c7c73beff6a9a02235a9c",
+        "df1c35635e51281508e264e1b0f18f712b1ee949",
+        "7392944e77e7851b5395ec71bbfd7c9c7af4daeb",
+        "5eeef19e89d57b689c6a4731807240a1291d95c3",
+        "93c133a4c9d5cefac0e1501b820411d5a7f6811a",
+        "06002b5b35c54025093ac3131138054f339539c6",
+        "cb7719beed2c5031bb4c5e4088ad04a94fd861dd",
+        "5d0941524ac88954d5394ba4eb4edf31e1b6ed18",
+        "7760c0b6d77b09ef84e9d78d1ed03af8fd513a35",
+        "d2049b4c7648864b2f1fbc8b82b81cd6d162fdc2",
+        "f52b8f0055aca0f36a8e1239d914fda398d00d56",
+        "31fdac839a2c4fbb61766a67dbeb4f1592065f64",
+        "6801b61c9dde02dac012917ee94be531032d4262",
+        "e0f2d06826654b41ab2cf7feb785366c1521a7b6",
+        "4046fb6f1dbfc81489aade4a1c288c863ecb4187",
+        "0faf234f793f3d283b7a498b70a8056877011f8c",
+        "572e5769792c892fa00cd78fe1c1036df685a967",
+        "89b7b888d368a1269b647ceccf1c6fc8350d7d91",
+        "8ad6ac86eda8a01a8f993d84a2e119e3d75f4930",
+        "2234937888fcce8c0f23998e059f07a591f593f8",
+        "5a4c1e23e0763d91422667aa7a1b68dff8a387fb",
+        "ea882f1fd3d40aa673f6c7cc77b126da16422f48",
+        "2358a46f44b316a5664ca3e3c3a26f98ad2291a6",
+        "c9e55607d98ba6a75b735ff5dfd56f061f1c5ca9",
+        "993714d86f06785454b3ab293988b095ccfe0f43",
+        "b4ebb1a3964f437ddd956124a7a7d1da17c6bfa7",
+        "71727c5eb9e904d500f8e2ef9c90c9afd456a18c",
+        "d2a1b45f59e68f754bfd07f421ca3093830c44b6",
+        "7f8f3daff265ab0f6a3a36bac77c8f053b7bdeaf",
+        "cc286f55025ae3f0e0aecadf21ff3b380130ce0a",
+        "32efe851bad4ebb542399eff994eed38a05c57a5",
+        "79433a5e05cfed69ccf809f0bdea9bde263ecf3f",
+        "c614afc986532202efcc9aced6defaef6818de2b",
+        "f73450f3e762e6159a5d4b6acfd594d3628bc542",
+        "4306c0ec9d8ef84ce72dbc55e168cbe2bf44545b",
+        "9fdd34f3ea227044802df6c275939ac26945f902",
+        "82d506bbda64997c9453129ec3ef0f35bdc49cf8",
+        "d446c398032169f9851b8792d84e6a68264cd64d",
+        "a8e729a9a329aeeae36de94febf42a75f8bf6c55",
+        "6442dc72d55173a830dad94ff7cd468d76261e59",
+        "10a1a5256b2909e618bf87fa3a606aa4f5cf9f70",
+        "c7709bbee19b0143e5df93b82b66ac4094d6d8a1",
+        "5819558c8c76155b625b04e87310ed02a4b7d6f2",
+        "e143ce71149bf5f91d8112266b0d18e67dd2eb2a",
+        "6aff8dc7c9b0761b4b3e1dffe08f68b930282785"
+      ]
+    },
+    {
+      "start_inclusive": "2026-11-23T00:00:00+05:00",
+      "end_exclusive": "2026-11-30T00:00:00+05:00",
+      "completed": 0,
+      "mean_issue_lifetime_seconds": null,
+      "p85_issue_lifetime_seconds": null,
+      "issue_numbers": [],
+      "branch_commits": 0,
+      "commit_shas": []
+    }
+  ],
+  "limitations": [
+    "Issue lifetime is not active cycle time. No historical board transitions were available.",
+    "Branch commit counts are not team productivity or completed user stories.",
+    "Weekly reconstructions do not establish that weekly ceremonies happened."
+  ],
+  "dora": {
+    "successful_deployments": 23,
+    "observed_utc_days": 3,
+    "matched_commit_samples": 23,
+    "lead_time_p50_seconds": 46.0,
+    "lead_time_p85_seconds": 58.0,
+    "cfr": null,
+    "restore_time": null,
+    "reason": "No incident-to-deployment attribution or production recovery pairs. Unknown is not zero.",
+    "deployments": [
+      {
+        "id": 7895561108,
+        "sha": "cb7719beed2c5031bb4c5e4088ad04a94fd861dd",
+        "success": "2026-11-18T20:38:10+00:00",
+        "commit_to_success_seconds": 83.0
+      },
+      {
+        "id": 7893958419,
+        "sha": "f52b8f0055aca0f36a8e1239d914fda398d00d56",
+        "success": "2026-11-18T19:30:14+00:00",
+        "commit_to_success_seconds": 48.0
+      },
+      {
+        "id": 7893909835,
+        "sha": "6801b61c9dde02dac012917ee94be531032d4262",
+        "success": "2026-11-18T19:28:08+00:00",
+        "commit_to_success_seconds": 54.0
+      },
+      {
+        "id": 7893576579,
+        "sha": "572e5769792c892fa00cd78fe1c1036df685a967",
+        "success": "2026-11-18T19:14:48+00:00",
+        "commit_to_success_seconds": 62.0
+      },
+      {
+        "id": 7893507651,
+        "sha": "8ad6ac86eda8a01a8f993d84a2e119e3d75f4930",
+        "success": "2026-11-18T19:11:48+00:00",
+        "commit_to_success_seconds": 57.0
+      },
+      {
+        "id": 7893078978,
+        "sha": "b4ebb1a3964f437ddd956124a7a7d1da17c6bfa7",
+        "success": "2026-11-18T18:54:30+00:00",
+        "commit_to_success_seconds": 44.0
+      },
+      {
+        "id": 7893026615,
+        "sha": "d2a1b45f59e68f754bfd07f421ca3093830c44b6",
+        "success": "2026-11-18T18:52:16+00:00",
+        "commit_to_success_seconds": 51.0
+      },
+      {
+        "id": 7875664207,
+        "sha": "c614afc986532202efcc9aced6defaef6818de2b",
+        "success": "2026-11-18T06:08:20+00:00",
+        "commit_to_success_seconds": 58.0
+      },
+      {
+        "id": 7875566076,
+        "sha": "4306c0ec9d8ef84ce72dbc55e168cbe2bf44545b",
+        "success": "2026-11-18T06:02:01+00:00",
+        "commit_to_success_seconds": 40.0
+      },
+      {
+        "id": 7875458140,
+        "sha": "82d506bbda64997c9453129ec3ef0f35bdc49cf8",
+        "success": "2026-11-18T05:54:44+00:00",
+        "commit_to_success_seconds": 45.0
+      },
+      {
+        "id": 7875036438,
+        "sha": "a8e729a9a329aeeae36de94febf42a75f8bf6c55",
+        "success": "2026-11-18T05:25:31+00:00",
+        "commit_to_success_seconds": 54.0
+      },
+      {
+        "id": 7818277925,
+        "sha": "e143ce71149bf5f91d8112266b0d18e67dd2eb2a",
+        "success": "2026-11-16T07:42:38+00:00",
+        "commit_to_success_seconds": 62.0
+      },
+      {
+        "id": 7807314699,
+        "sha": "c4d97919ab4b62859ecbe362c5996811006ae9a6",
+        "success": "2026-11-15T17:43:28+00:00",
+        "commit_to_success_seconds": 47.0
+      },
+      {
+        "id": 7807182481,
+        "sha": "e65c78e2f55058a9df6d6fe95520c297582f1c5e",
+        "success": "2026-11-15T17:33:11+00:00",
+        "commit_to_success_seconds": 51.0
+      },
+      {
+        "id": 7807174250,
+        "sha": "06abbaa2121eacf52dc8f1a25de424367549c152",
+        "success": "2026-11-15T17:32:32+00:00",
+        "commit_to_success_seconds": 38.0
+      },
+      {
+        "id": 7806815942,
+        "sha": "4c41432afc51d94187d5bb7cb4ff6f4e088c8afe",
+        "success": "2026-11-15T17:05:26+00:00",
+        "commit_to_success_seconds": 32.0
+      },
+      {
+        "id": 7806810772,
+        "sha": "43dee17ee80569c326f7eb9b16a91524486b3ada",
+        "success": "2026-11-15T17:05:06+00:00",
+        "commit_to_success_seconds": 34.0
+      },
+      {
+        "id": 7806742986,
+        "sha": "42a0f6292e756b0cf7e04864adbfdcc1cfbdc83f",
+        "success": "2026-11-15T17:00:06+00:00",
+        "commit_to_success_seconds": 41.0
+      },
+      {
+        "id": 7806728734,
+        "sha": "84742d6949c211690b795f053e7f3237a4bbe315",
+        "success": "2026-11-15T16:58:49+00:00",
+        "commit_to_success_seconds": 46.0
+      },
+      {
+        "id": 7806573882,
+        "sha": "f6667bdc2e86459513ef9eff5cd8460de3029ec7",
+        "success": "2026-11-15T16:46:01+00:00",
+        "commit_to_success_seconds": 31.0
+      },
+      {
+        "id": 7806413207,
+        "sha": "361bcf33697e02e31c9a363d1a6e1d0ef9e72226",
+        "success": "2026-11-15T16:33:22+00:00",
+        "commit_to_success_seconds": 33.0
+      },
+      {
+        "id": 7806400070,
+        "sha": "9b1fa84987b6c545b6cdfb706930d7b15b826889",
+        "success": "2026-11-15T16:32:18+00:00",
+        "commit_to_success_seconds": 28.0
+      },
+      {
+        "id": 7806334061,
+        "sha": "5a64d42f878f7d4d5285559d7f8f33b1789764c9",
+        "success": "2026-11-15T16:27:05+00:00",
+        "commit_to_success_seconds": 39.0
+      }
+    ]
+  }
+}
