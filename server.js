@@ -5,7 +5,9 @@ import { dirname, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { promisify } from 'node:util';
 import { defaultDatabase, openDatabase } from './database.js';
+import { openPostgres } from './postgres.js';
 import { demoLogin, seedDemo } from './demo-data.js';
+import { ModelError, modelMessages, modelSettings, requestModel } from './assistant-model.js';
 
 const keyFor = promisify(scrypt);
 const hashOptions = { N: 32768, r: 8, p: 3, maxmem: 64 * 1024 * 1024 };
@@ -116,7 +118,7 @@ function validationHeaders(res) {
 
 function safeProgress(data) {
   if (!data || Array.isArray(data) || typeof data !== 'object') throw invalid('Формат прогресса не поддерживается.');
-  const subset = Object.fromEntries(['sessions', 'favorites', 'bestQuiz', 'translated', 'activeDays', 'challengeDays', 'review', 'game', 'mistakes']
+  const subset = Object.fromEntries(['sessions', 'favorites', 'bookmarks', 'bestQuiz', 'translated', 'activeDays', 'challengeDays', 'review', 'game', 'mistakes']
     .filter((key) => Object.hasOwn(data, key)).map((key) => [key, data[key]]));
   const encoded = JSON.stringify(subset);
   if (Buffer.byteLength(encoded) > 96 * 1024) throw new RequestError(413, 'too_large', 'Файл прогресса слишком большой.');
@@ -141,14 +143,16 @@ function createThrottle() {
   };
 }
 
-export function createTilServer({ dbPath = ':memory:', staticDir = 'dist', origin = 'http://127.0.0.1:4173', demo = false } = {}) {
-  if (demo && (dbPath !== ':memory:' || new URL(origin).hostname !== '127.0.0.1')) {
+export function createTilServer({ dbPath = ':memory:', databaseUrl, staticDir = 'dist', origin = 'http://127.0.0.1:4173', demo = false, ai = modelSettings() } = {}) {
+  if (demo && (databaseUrl || dbPath !== ':memory:' || new URL(origin).hostname !== '127.0.0.1')) {
     throw new Error('Демо запускается только на 127.0.0.1 с базой в памяти.');
   }
   const publicOrigin = new URL(origin).origin;
+  const localAI = ['127.0.0.1', 'localhost', '[::1]'].includes(new URL(origin).hostname);
+  let modelBusy = false;
   const secure = publicOrigin.startsWith('https:');
   const cookieName = demo ? 'til_demo_session' : 'til_session';
-  const db = openDatabase(dbPath);
+  const db = databaseUrl ? openPostgres(databaseUrl) : openDatabase(dbPath);
   if (demo) seedDemo(db);
   const q = (sql) => db.prepare(sql);
   const fetchLogin = q('SELECT * FROM accounts WHERE login = ?');
@@ -186,13 +190,13 @@ export function createTilServer({ dbPath = ':memory:', staticDir = 'dist', origi
     };
   }
 
-  function signIn(req, res, account, status) {
+  async function signIn(req, res, account, status) {
     const token = randomBytes(32).toString('base64url');
     const current = sessionId(req, cookieName);
-    if (current) deleteSession.run(current);
+    if (current) await deleteSession.run(current);
     const now = Date.now();
-    expireSessions.run(now);
-    addSession.run(sessionDigest(token), account.id, now + sessionSeconds * 1000);
+    await expireSessions.run(now);
+    await addSession.run(sessionDigest(token), account.id, now + sessionSeconds * 1000);
     reply(res, status, expose(account), {
       'Set-Cookie': cookieName + '=' + token + '; Path=/; HttpOnly; SameSite=Strict; Max-Age=' + sessionSeconds + (secure ? '; Secure' : '')
     });
@@ -206,12 +210,12 @@ export function createTilServer({ dbPath = ':memory:', staticDir = 'dist', origi
       if (!['open', 'closed'].includes(state) || !Number.isSafeInteger(before) || before < 1) {
         throw invalid('Некорректный фильтр обращений.');
       }
-      expireNotes.run(Date.now() - 90 * 86400000);
-      const rows = q('SELECT id,category,message,created,state FROM feedback WHERE state = ? AND id < ? ORDER BY id DESC LIMIT 21')
+      await expireNotes.run(Date.now() - 90 * 86400000);
+      const rows = await q('SELECT id,category,message,created,state FROM feedback WHERE state = ? AND id < ? ORDER BY id DESC LIMIT 21')
         .all(state, before);
       const next = rows.length > 20 ? rows[19].id : null;
-      const counts = q("SELECT count(*) FILTER (WHERE state = 'open') AS open, count(*) FILTER (WHERE state = 'closed') AS closed FROM feedback").get();
-      return reply(res, 200, { entries: rows.slice(0, 20), next, counts, accounts: q('SELECT count(*) AS total FROM accounts').get().total });
+      const counts = await q("SELECT count(*) FILTER (WHERE state = 'open') AS open, count(*) FILTER (WHERE state = 'closed') AS closed FROM feedback").get();
+      return reply(res, 200, { entries: rows.slice(0, 20), next, counts, accounts: (await q('SELECT count(*) AS total FROM accounts').get()).total });
     }
     const id = Number(url.pathname.match(/^\/api\/admin\/feedback\/(\d+)$/)?.[1]);
     if (req.method !== 'PATCH' || !Number.isSafeInteger(id) || id < 1) {
@@ -219,8 +223,8 @@ export function createTilServer({ dbPath = ':memory:', staticDir = 'dist', origi
     }
     const { state } = await jsonBody(req);
     if (!['open', 'closed'].includes(state)) throw invalid('Выбери допустимый статус обращения.');
-    if (!fetchAccount.get(account.id)?.admin) throw new RequestError(403, 'admin_required', 'Доступ владельца отозван.');
-    const updated = q('UPDATE feedback SET state = ? WHERE id = ? AND created > ?')
+    if (!(await fetchAccount.get(account.id))?.admin) throw new RequestError(403, 'admin_required', 'Доступ владельца отозван.');
+    const updated = await q('UPDATE feedback SET state = ? WHERE id = ? AND created > ?')
       .run(state, id, Date.now() - 90 * 86400000);
     if (!updated.changes) throw new RequestError(404, 'not_found', 'Обращение больше недоступно.');
     return reply(res, 200, { id, state });
@@ -233,15 +237,40 @@ export function createTilServer({ dbPath = ':memory:', staticDir = 'dist', origi
     }
     const ip = req.socket.remoteAddress || 'local';
     const digest = sessionId(req, cookieName);
-    const account = digest ? findSession.get(digest, Date.now()) : undefined;
+    const account = digest ? await findSession.get(digest, Date.now()) : undefined;
     const method = req.method;
-    if (method === 'GET' && path === '/api/health') return reply(res, 200, { ok: true });
+    if (method === 'GET' && path === '/api/health') {
+      await q('SELECT 1 AS ok').get();
+      return reply(res, 200, { ok: true });
+    }
+    if (method === 'GET' && path === '/api/assistant') return reply(res, 200, { available: Boolean(ai), loginRequired: !localAI });
+    if (method === 'POST' && path === '/api/assistant') {
+      if (!ai) throw new RequestError(503, 'ai_unavailable', 'Нейросеть ещё не подключена к серверу сайта.');
+      if (!localAI && !account) throw loginRequired();
+      throttle('ai:' + (account?.id ?? ip), 20, 600000);
+      const messages = modelMessages(await jsonBody(req));
+      if (modelBusy) throw new RequestError(429, 'ai_busy', 'Нейросеть отвечает на другой вопрос. Попробуй чуть позже.');
+      modelBusy = true;
+      const controller = new AbortController();
+      const cancel = () => controller.abort();
+      const timer = setTimeout(cancel, 120000);
+      res.once('close', cancel);
+      try {
+        const result = await requestModel(ai, messages, controller.signal);
+        if (!res.destroyed) reply(res, 200, result);
+      } finally {
+        clearTimeout(timer);
+        res.removeListener('close', cancel);
+        modelBusy = false;
+      }
+      return;
+    }
     if (method === 'GET' && path === '/api/account') return reply(res, 200, account ? expose(account) : { user: null });
     if (path === '/api/demo/admin' && method === 'POST') {
       if (!demo || req.socket.remoteAddress !== '127.0.0.1') {
         throw new RequestError(404, 'not_found', 'Такой страницы нет.');
       }
-      const owner = fetchLogin.get(demoLogin);
+      const owner = await fetchLogin.get(demoLogin);
       if (!owner?.admin) throw new RequestError(409, 'demo_reset', 'Перезапусти демо, чтобы восстановить аккаунт.');
       return signIn(req, res, owner, 200);
     }
@@ -254,21 +283,21 @@ export function createTilServer({ dbPath = ':memory:', staticDir = 'dist', origi
       if (body.accept !== true) throw invalid('Подтверди согласие на сохранение данных аккаунта.');
       const salt = randomBytes(16).toString('hex');
       const key = await derive(password, salt);
-      const result = q('INSERT OR IGNORE INTO accounts(login,name,salt,password_hash) VALUES(?,?,?,?)').run(login, name, salt, key.toString('hex'));
+      const result = await q('INSERT OR IGNORE INTO accounts(login,name,salt,password_hash) VALUES(?,?,?,?)').run(login, name, salt, key.toString('hex'));
       if (!result.changes) throw new RequestError(409, 'login_taken', 'Этот логин занят. Выбери другой.');
-      return signIn(req, res, fetchAccount.get(result.lastInsertRowid), 201);
+      return signIn(req, res, await fetchAccount.get(result.lastInsertRowid), 201);
     }
     if (method === 'POST' && path === '/api/login') {
       throttle('login:' + ip, 16, 10 * 60 * 1000);
       const body = await jsonBody(req);
       const login = loginName(body.login);
       throttle('login:' + ip + ':' + login, 6, 10 * 60 * 1000);
-      const user = fetchLogin.get(login);
+      const user = await fetchLogin.get(login);
       if (!await verifyPassword(user, passwordInput(body.password))) throw invalidCredentials();
       return signIn(req, res, user, 200);
     }
     if (method === 'POST' && path === '/api/logout') {
-      if (digest) deleteSession.run(digest);
+      if (digest) await deleteSession.run(digest);
       return reply(res, 200, { user: null }, { 'Set-Cookie': expiredCookie(secure, cookieName) });
     }
     if (!account) throw loginRequired();
@@ -277,27 +306,27 @@ export function createTilServer({ dbPath = ':memory:', staticDir = 'dist', origi
       const body = await jsonBody(req);
       const goal = body.weeklyGoal;
       if (!Number.isInteger(goal) || goal < 1 || goal > 7) throw invalid('Выбери от одного до семи дней.');
-      q('UPDATE accounts SET name = ?, weekly_goal = ? WHERE id = ?').run(displayName(body.name), goal, account.id);
-      return reply(res, 200, { user: expose(fetchAccount.get(account.id)).user });
+      await q('UPDATE accounts SET name = ?, weekly_goal = ? WHERE id = ?').run(displayName(body.name), goal, account.id);
+      return reply(res, 200, { user: expose(await fetchAccount.get(account.id)).user });
     }
     if (method === 'DELETE' && path === '/api/account') {
       throttle('delete:' + account.id, 5, 10 * 60 * 1000);
       const body = await jsonBody(req);
       if (!await verifyPassword(account, passwordInput(body.password))) throw invalidCredentials();
-      q('DELETE FROM accounts WHERE id = ?').run(account.id);
+      await q('DELETE FROM accounts WHERE id = ?').run(account.id);
       return reply(res, 200, { user: null }, { 'Set-Cookie': expiredCookie(secure, cookieName) });
     }
     if (method === 'PUT' && path === '/api/progress') {
       const body = await jsonBody(req);
       if (!Number.isInteger(body.revision) || body.revision < 0) throw invalid('Не удалось сверить версию прогресса.');
-      const result = q('UPDATE accounts SET progress = ?, progress_rev = progress_rev + 1 WHERE id = ? AND progress_rev = ?')
+      const result = await q('UPDATE accounts SET progress = ?, progress_rev = progress_rev + 1 WHERE id = ? AND progress_rev = ?')
         .run(safeProgress(body.progress), account.id, body.revision);
       if (!result.changes) throw new RequestError(409, 'revision_conflict', 'Прогресс изменился в другой вкладке.');
       return reply(res, 200, { revision: body.revision + 1 });
     }
     if (path === '/api/feedback' && method === 'GET') {
-      expireNotes.run(Date.now() - 90 * 86400000);
-      const entries = q('SELECT id,category,message,created,state FROM feedback WHERE account_id = ? ORDER BY id DESC LIMIT 20').all(account.id);
+      await expireNotes.run(Date.now() - 90 * 86400000);
+      const entries = await q('SELECT id,category,message,created,state FROM feedback WHERE account_id = ? ORDER BY id DESC LIMIT 20').all(account.id);
       return reply(res, 200, { entries });
     }
     if (path === '/api/feedback' && method === 'POST') {
@@ -308,8 +337,8 @@ export function createTilServer({ dbPath = ':memory:', staticDir = 'dist', origi
         throw invalid('Выбери тему и напиши от 8 до 1200 символов.');
       }
       const now = Date.now();
-      expireNotes.run(now - 90 * 86400000);
-      const added = q('INSERT INTO feedback(account_id,category,message,created) VALUES(?,?,?,?)')
+      await expireNotes.run(now - 90 * 86400000);
+      const added = await q('INSERT INTO feedback(account_id,category,message,created) VALUES(?,?,?,?)')
         .run(account.id, body.category, message, now);
       return reply(res, 201, { id: added.lastInsertRowid });
     }
@@ -323,6 +352,7 @@ export function createTilServer({ dbPath = ':memory:', staticDir = 'dist', origi
       const url = new URL(req.url, publicOrigin);
       const path = url.pathname;
       if (path.startsWith('/api/')) {
+        await db.ready;
         await serveApi(req, res, url);
         return;
       }
@@ -358,14 +388,18 @@ export function createTilServer({ dbPath = ':memory:', staticDir = 'dist', origi
       res.writeHead(200, headers);
       res.end(req.method === 'HEAD' ? undefined : file);
     } catch (error) {
-      if (error instanceof RequestError) reply(res, error.status, { code: error.code, message: error.message });
+      if (error instanceof RequestError || error instanceof ModelError) reply(res, error.status, { code: error.code ?? 'ai_error', message: error.message });
       else if (error.code === 'ENOENT') reply(res, 404, { code: 'not_found', message: 'Сначала собери приложение командой npm run build.' });
       else reply(res, 500, { code: 'internal', message: 'Временная ошибка сервера.' });
     }
   });
   server.requestTimeout = 15000;
   server.headersTimeout = 10000;
-  server.on('close', () => db.close());
+  server.databaseReady = db.ready || Promise.resolve();
+  server.databaseClosed = new Promise((resolve, reject) => {
+    server.once('close', () => Promise.resolve(db.close()).then(resolve, reject));
+  });
+  server.databaseClosed.catch(() => {});
   return server;
 }
 
@@ -373,12 +407,24 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   const host = process.env.TIL_HOST || '127.0.0.1';
   const port = Number(process.env.PORT || 4173);
   const origin = process.env.TIL_ORIGIN || 'http://127.0.0.1:' + port;
-  if (!['127.0.0.1', '::1'].includes(host) && !origin.startsWith('https://')) {
+  if (!['127.0.0.1', '::1'].includes(host) && !origin.startsWith('https://')
+    && !['127.0.0.1', 'localhost', '[::1]'].includes(new URL(origin).hostname)) {
     throw new Error('A non-loopback server requires TIL_ORIGIN with HTTPS and a TLS reverse proxy.');
   }
   const root = dirname(fileURLToPath(import.meta.url));
   const dbPath = process.env.TIL_DB ? resolve(process.env.TIL_DB) : defaultDatabase;
-  mkdirSync(dirname(dbPath), { recursive: true });
-  createTilServer({ dbPath, origin, staticDir: resolve(root, 'dist') })
-    .listen(port, host, () => console.log('Тіл Mix: ' + origin));
+  if (!process.env.DATABASE_URL) mkdirSync(dirname(dbPath), { recursive: true });
+  const server = createTilServer({ dbPath, databaseUrl: process.env.DATABASE_URL, origin, staticDir: resolve(root, 'dist') });
+  try {
+    await server.databaseReady;
+    server.listen(port, host, () => console.log('Тіл Mix: ' + origin + (process.env.DATABASE_URL ? ' · PostgreSQL' : ' · SQLite')));
+    const stop = () => server.close(() => server.databaseClosed.then(() => process.exit(0)));
+    process.once('SIGTERM', stop);
+    process.once('SIGINT', stop);
+  } catch {
+    console.error('Не удалось подключить базу данных. Проверь настройки подключения.');
+    server.emit('close');
+    await server.databaseClosed;
+    process.exitCode = 1;
+  }
 }

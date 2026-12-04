@@ -12,6 +12,6 @@ export const options = {
 };
 
 export default function () {
-  const response = http.get('http://host.docker.internal:4318/api/health');
+  const response = http.get((__ENV.TIL_BASE_URL || 'http://host.docker.internal:4181') + '/api/health');
   check(response, { 'ok health JSON': (result) => result.status === 200 && result.json('ok') === true });
 }

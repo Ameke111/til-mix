@@ -1,0 +1,11 @@
+# Optional lab-11 monitor. First pull requires Internet; core transfer ZIP is offline-capable without it.
+services:
+  monitoring:
+    image: louislam/uptime-kuma@sha256:7554dba313c84e44fee921ef3b5626ba1c711e412e82815e8c957517026112a9
+    ports:
+      - "127.0.0.1:${TIL_MONITOR_PORT:-3031}:3001"
+    volumes:
+      - uptime_kuma_data:/app/data
+    restart: unless-stopped
+volumes:
+  uptime_kuma_data:

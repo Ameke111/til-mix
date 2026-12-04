@@ -1,0 +1,16 @@
+.git
+node_modules
+dist
+.til-data
+.env*
+*.sqlite*
+*.dump
+__pycache__
+lab12
+lab13
+lab14
+course
+database
+docker-images
+transfer
+*.test.js

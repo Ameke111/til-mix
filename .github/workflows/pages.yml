@@ -13,6 +13,22 @@ jobs:
   build:
     name: Verify Til Mix
     runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:18-bookworm
+        env:
+          POSTGRES_DB: til_test
+          POSTGRES_USER: til_test
+          POSTGRES_PASSWORD: ci-only-test-password
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U til_test -d til_test"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 12
+    env:
+      TIL_TEST_DATABASE_URL: postgresql://til_test:ci-only-test-password@127.0.0.1:5432/til_test
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
@@ -54,6 +70,7 @@ jobs:
     needs: build
     runs-on: ubuntu-latest
     permissions:
+      contents: read
       pages: write
       id-token: write
     concurrency:
@@ -65,3 +82,20 @@ jobs:
       - name: Publish site
         id: pages
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: 24
+      - name: Smoke published page and assets
+        env:
+          TIL_PAGES_URL: ${{ steps.pages.outputs.page_url }}
+          TIL_SMOKE_OUTPUT: pages-smoke.json
+        run: node course/pages-smoke.mjs
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        if: always()
+        with:
+          name: pages-http-smoke
+          path: pages-smoke.json
+          if-no-files-found: warn

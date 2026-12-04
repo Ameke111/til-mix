@@ -1,0 +1,15 @@
+{
+  "captured_utc": "2026-12-03T18:59:50.892Z",
+  "url": "https://api.github.com/repos/Ameke111/til-mix/branches/main/protection/required_status_checks",
+  "strict": true,
+  "contexts": [
+    "Verify Til Mix"
+  ],
+  "contexts_url": "https://api.github.com/repos/Ameke111/til-mix/branches/main/protection/required_status_checks/contexts",
+  "checks": [
+    {
+      "context": "Verify Til Mix",
+      "app_id": 15368
+    }
+  ]
+}

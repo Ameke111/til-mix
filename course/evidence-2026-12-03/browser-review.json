@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-03",
+  "surface": "Local Docker, Chromium desktop mobile emulation, not a physical phone",
+  "layout": [
+    {
+      "viewport": 320,
+      "scroll_width": 305
+    },
+    {
+      "viewport": 390,
+      "scroll_width": 375
+    },
+    {
+      "viewport": 1440,
+      "scroll_width": 1425
+    }
+  ],
+  "keyboard": "English cafe dialog closed by Escape, focus returned to its start button. Full keyboard audit not done.",
+  "unlabelled_form_controls": 0,
+  "h1_count": 1,
+  "network": {
+    "latency_ms": 150,
+    "download_bytes_per_second": 200000,
+    "upload_bytes_per_second": 93750,
+    "cold_cache": true
+  },
+  "runs": [
+    {
+      "fmp_ms": 1614,
+      "dcl_ms": 2637
+    },
+    {
+      "fmp_ms": 1361,
+      "dcl_ms": 2585
+    },
+    {
+      "fmp_ms": 1484,
+      "dcl_ms": 2621
+    }
+  ],
+  "fmp_median_ms": 1484,
+  "dcl_median_ms": 2621,
+  "lcp": null,
+  "limitations": "CDP PerformanceTimeline unavailable. FMP and DOMContentLoaded are not LCP. No accessibility certification."
+}

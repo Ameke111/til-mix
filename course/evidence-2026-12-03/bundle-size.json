@@ -1,0 +1,18 @@
+{
+  "scope": "Initial HTML plus referenced local JS/CSS, excludes lazy speech/audio and font/network costs",
+  "rows": [
+    {
+      "file": "index.html",
+      "gzip_bytes": 8762
+    },
+    {
+      "file": "./assets/site-5ESWCIZZ.css",
+      "gzip_bytes": 16793
+    },
+    {
+      "file": "./assets/app-OYWE4HD2.js",
+      "gzip_bytes": 71529
+    }
+  ],
+  "total_gzip_bytes": 97084
+}

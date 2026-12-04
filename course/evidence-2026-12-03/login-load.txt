@@ -1,0 +1,62 @@
+
+         /\      Grafana   /‾‾/
+    /\  /  \     |\  __   /  /
+   /  \/    \    | |/ /  /   ‾‾\
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/
+
+
+     execution: local
+        script: /scripts/login-smoke.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 2 max VUs, 10m30s max duration (incl. graceful stop):
+              * default: 4 iterations shared among 2 VUs (maxDuration: 10m0s, gracefulStop: 30s)
+
+
+running (00m01.0s), 0/2 VUs, 4 complete and 0 interrupted iterations
+default ✓ [ 100% ] 2 VUs  00m00.6s/10m0s  4/4 shared iters
+
+
+  █ THRESHOLDS
+
+    checks
+    ✓ 'rate==1' rate=100.00%
+
+    http_req_duration
+    ✓ 'p(95)<1200' p(95)=366.85ms
+
+    http_req_failed
+    ✓ 'rate==0' rate=0.00%
+
+
+  █ TOTAL RESULTS
+
+    checks_total.......: 5       3.964889/s
+    checks_succeeded...: 100.00% 5 out of 5
+    checks_failed......: 0.00%   0 out of 5
+
+    ✓ login succeeds
+    ✓ disposable account removed
+
+    HTTP
+    http_req_duration..............: avg=302.12ms min=248.6ms  med=295.8ms  max=379.12ms p(90)=354.57ms p(95)=366.85ms
+      { expected_response:true }...: avg=302.12ms min=248.6ms  med=295.8ms  max=379.12ms p(90)=354.57ms p(95)=366.85ms
+    http_req_failed................: 0.00%  0 out of 6
+    http_reqs......................: 6      4.757866/s
+
+    EXECUTION
+    iteration_duration.............: avg=294.22ms min=251.54ms med=297.48ms max=330.38ms p(90)=326.26ms p(95)=328.32ms
+    iterations.....................: 4      3.171911/s
+    vus............................: 0      min=0      max=0
+    vus_max........................: 2      min=2      max=2
+
+    NETWORK
+    data_received..................: 4.9 kB 3.9 kB/s
+    data_sent......................: 1.5 kB 1.2 kB/s
+
+
+
+
+running (00m01.3s), 0/2 VUs, 4 complete and 0 interrupted iterations
+default ✓ [ 100% ] 2 VUs  00m00.6s/10m0s  4/4 shared iters
