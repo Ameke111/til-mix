@@ -1,0 +1,129 @@
+{
+  "language": "kk",
+  "source_language": "ru",
+  "date": "2026-12-04",
+  "scope": "15 full reports; accompanying course documents and presentation",
+  "checks": [
+    {
+      "file": "lab-01.md",
+      "source_table_rows": 72,
+      "translated_table_rows": 72,
+      "source_links": 19,
+      "translated_links": 19,
+      "distinct_numeric_values_preserved": true
+    },
+    {
+      "file": "lab-02.md",
+      "source_table_rows": 16,
+      "translated_table_rows": 16,
+      "source_links": 9,
+      "translated_links": 9,
+      "distinct_numeric_values_preserved": true
+    },
+    {
+      "file": "lab-03.md",
+      "source_table_rows": 11,
+      "translated_table_rows": 11,
+      "source_links": 8,
+      "translated_links": 8,
+      "distinct_numeric_values_preserved": true
+    },
+    {
+      "file": "lab-04.md",
+      "source_table_rows": 84,
+      "translated_table_rows": 84,
+      "source_links": 28,
+      "translated_links": 28,
+      "distinct_numeric_values_preserved": true
+    },
+    {
+      "file": "lab-05.md",
+      "source_table_rows": 57,
+      "translated_table_rows": 57,
+      "source_links": 4,
+      "translated_links": 4,
+      "distinct_numeric_values_preserved": true
+    },
+    {
+      "file": "lab-06.md",
+      "source_table_rows": 38,
+      "translated_table_rows": 38,
+      "source_links": 12,
+      "translated_links": 12,
+      "distinct_numeric_values_preserved": true
+    },
+    {
+      "file": "lab-07.md",
+      "source_table_rows": 57,
+      "translated_table_rows": 57,
+      "source_links": 15,
+      "translated_links": 15,
+      "distinct_numeric_values_preserved": true
+    },
+    {
+      "file": "lab-08.md",
+      "source_table_rows": 42,
+      "translated_table_rows": 42,
+      "source_links": 13,
+      "translated_links": 13,
+      "distinct_numeric_values_preserved": true
+    },
+    {
+      "file": "lab-09.md",
+      "source_table_rows": 23,
+      "translated_table_rows": 23,
+      "source_links": 13,
+      "translated_links": 13,
+      "distinct_numeric_values_preserved": true
+    },
+    {
+      "file": "lab-10.md",
+      "source_table_rows": 31,
+      "translated_table_rows": 31,
+      "source_links": 13,
+      "translated_links": 13,
+      "distinct_numeric_values_preserved": true
+    },
+    {
+      "file": "lab-11.md",
+      "source_table_rows": 31,
+      "translated_table_rows": 31,
+      "source_links": 14,
+      "translated_links": 14,
+      "distinct_numeric_values_preserved": true
+    },
+    {
+      "file": "lab-12.md",
+      "source_table_rows": 37,
+      "translated_table_rows": 37,
+      "source_links": 14,
+      "translated_links": 14,
+      "distinct_numeric_values_preserved": true
+    },
+    {
+      "file": "lab-13.md",
+      "source_table_rows": 21,
+      "translated_table_rows": 21,
+      "source_links": 13,
+      "translated_links": 13,
+      "distinct_numeric_values_preserved": true
+    },
+    {
+      "file": "lab-14.md",
+      "source_table_rows": 34,
+      "translated_table_rows": 34,
+      "source_links": 11,
+      "translated_links": 11,
+      "distinct_numeric_values_preserved": true
+    },
+    {
+      "file": "lab-15.md",
+      "source_table_rows": 33,
+      "translated_table_rows": 33,
+      "source_links": 20,
+      "translated_links": 20,
+      "distinct_numeric_values_preserved": true
+    }
+  ],
+  "limitation": "Structural checks are not independent linguistic expert review. Exact UI/model quotations and raw technical evidence keep their original language."
+}
